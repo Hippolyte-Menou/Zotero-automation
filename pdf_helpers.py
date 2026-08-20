@@ -5,7 +5,6 @@ PDF strategies: Zotero scanning, DOI/PMCID extraction, attachment
 linking, download, and validation.
 """
 
-import copy
 import logging
 import os
 from pathlib import Path
@@ -14,16 +13,15 @@ import requests
 from pyzotero import zotero
 
 from bio_toolkit.config import ZOTERO_GROUP_ID, zotero_api_key
-from bio_toolkit.util.cache import pdf_corpus_dir
+from bio_toolkit.util.cache import incoming_dir
 from genebot import identifiers
 
 logger = logging.getLogger(__name__)
 
-# Shared PDF corpus = literature/pdfs/ (under the Zotero Linked Attachment Base
-# Directory, where ZotMoov parks the citekey-named PDFs). Resolved via the
-# toolkit so every project agrees on the location; OneDrive-synced, never
-# git-tracked.
-PDF_SAVE_DIR = pdf_corpus_dir()
+# Staging area for freshly downloaded PDFs. Zotero owns the corpus; these files
+# are waiting to be uploaded into it by attach_pdfs.py, and nothing reads papers
+# from here.
+PDF_SAVE_DIR = incoming_dir()
 UNPAYWALL_EMAIL = "h.menou@ucl.ac.uk"
 
 # Polite headers for API requests
@@ -192,32 +190,3 @@ def safe_remove(filepath: str) -> None:
         os.remove(filepath)
     except OSError:
         pass
-
-
-# ---------------------------------------------------------------------------
-# Zotero attachment
-# ---------------------------------------------------------------------------
-
-_linked_file_template: dict | None = None
-
-
-def link_pdf_to_item(zot: zotero.Zotero, item_key: str, pdf_path: str) -> bool:
-    """Create a linked-file attachment pointing to pdf_path on disk."""
-    global _linked_file_template
-    try:
-        if _linked_file_template is None:
-            _linked_file_template = zot.item_template("attachment", "linked_file")
-        template = copy.deepcopy(_linked_file_template)
-        template["title"] = Path(pdf_path).name
-        template["path"] = str(Path(pdf_path).resolve())
-        template["contentType"] = "application/pdf"
-        result = zot.create_items([template], parentid=item_key)
-        if result.get("success"):
-            return True
-        if result.get("failure"):
-            logger.warning(f"Linked attachment failed for {item_key}: {result['failure']}")
-            return False
-        return True
-    except Exception as e:
-        logger.error(f"Linked attachment error for {item_key}: {e}")
-        return False

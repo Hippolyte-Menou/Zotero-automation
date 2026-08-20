@@ -45,7 +45,6 @@ from pdf_helpers import (
     extract_pmcid,
     format_title,
     safe_filename,
-    link_pdf_to_item,
 )
 from pdf_strategies import PdfStrategy, BROWSER_STRATEGIES
 from pdf_strategies.browser_session import BrowserSession
@@ -99,9 +98,7 @@ def fetch_pdfs(
                 dest_path = Path(save_dir) / filename
 
                 if dest_path.exists():
-                    logger.info(f"  Already on disk: {filename}")
-                    if zot and link_pdf_to_item(zot, key, str(dest_path)):
-                        logger.info(f"  Linked successfully")
+                    logger.info(f"  Already staged: {filename}")
                     stats["skipped"] += 1
                     time.sleep(0.5)
                     continue
@@ -122,15 +119,11 @@ def fetch_pdfs(
 
                 logger.info(f"  Saved via {source}: {filename}")
 
-                if zot:
-                    if link_pdf_to_item(zot, key, filepath):
-                        logger.info(f"  Linked successfully")
-                        stats[source] += 1
-                    else:
-                        logger.warning(f"  Zotero link failed (file kept on disk)")
-                        stats["failed"] += 1
-                else:
-                    stats[source] += 1
+                # Staged only. Zotero owns the corpus, and attachments are
+                # created by attach_pdfs.py, which uploads the bytes through the
+                # API. The old linked-file path produced zero attachments in the
+                # group library -- linkMode 2 does not survive group sync.
+                stats[source] += 1
 
                 time.sleep(rate_limit)
 
