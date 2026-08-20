@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Publish the citekey -> PDF manifest from Zotero's database.
+
+Zotero owns the corpus bytes; this publishes *where they are* so nothing
+downstream has to derive identity from a filesystem path. That derivation is
+unsound here: storage/ is keyed by opaque Zotero item keys, and its filenames
+are not unique -- 2,181 citekeys hold more than one PDF attachment, and 45
+attachments share the name '_.pdf' from bot downloads that never got named.
+
+Reads the database, never writes it. The write path is attach_pdfs.py.
+
+Design: lab/docs/superpowers/specs/2026-08-20-corpus-single-source-design.md
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import shutil
+import sqlite3
+import sys
+import tempfile
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+
+DEFAULT_GROUP_ID = 6432168
+DEFAULT_DB = Path.home() / "Zotero" / "zotero.sqlite"
+DEFAULT_DATA_DIR = Path.home() / "Zotero"
+
+# Verified against the live database: 0 imported_file, 1 imported_url,
+# 2 linked_file, 3 linked_url. Only the first two are stored under storage/.
+IMPORTED_FILE, IMPORTED_URL = 0, 1
+STORED_MODES = (IMPORTED_FILE, IMPORTED_URL)
+
+STORAGE_PREFIX = "storage:"
+
+
+@dataclass(frozen=True)
+class Resolved:
+    zotero_key: str
+    link_mode: int
+    rel: str
+    size: int
+
+
+def open_readonly(db: Path) -> tuple[sqlite3.Connection, Path | None]:
+    """Open *db* read-only, copying it first if the live file is locked.
+
+    Deliberately not `immutable=1`: that pragma promises SQLite the file cannot
+    change, which is false while Zotero is running, and makes the results of a
+    concurrent write undefined rather than merely stale.
+
+    Returns (connection, scratch_copy_or_None) so the caller can clean up.
+    """
+    try:
+        conn = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
+        conn.execute("select count(*) from fields").fetchone()
+        return conn, None
+    except sqlite3.Error:
+        scratch = Path(tempfile.mkdtemp(prefix="corpus-manifest-")) / "zotero.sqlite"
+        shutil.copy2(db, scratch)
+        return sqlite3.connect(f"file:{scratch.as_posix()}?mode=ro", uri=True), scratch
+
+
+def citekey_field_id(conn: sqlite3.Connection) -> int:
+    """Resolve citationKey's fieldID by name.
+
+    It is 9 in the current database, but that is schema numbering, not API.
+    """
+    row = conn.execute("select fieldID from fields where fieldName = 'citationKey'").fetchone()
+    if row is None:
+        raise RuntimeError("no 'citationKey' field in this database -- Zotero too old?")
+    return int(row[0])
+
+
+def library_id_for_group(conn: sqlite3.Connection, group_id: int) -> int:
+    row = conn.execute("select libraryID from groups where groupID = ?", (group_id,)).fetchone()
+    if row is None:
+        raise RuntimeError(f"group {group_id} not found in this database")
+    return int(row[0])
+
+
+def _citekeys(conn, library_id: int, field_id: int) -> dict[int, str]:
+    return {
+        item_id: value
+        for item_id, value in conn.execute(
+            "select i.itemID, v.value from itemData d "
+            "join itemDataValues v on v.valueID = d.valueID "
+            "join items i on i.itemID = d.itemID "
+            "where d.fieldID = ? and i.libraryID = ?",
+            (field_id, library_id),
+        )
+    }
+
+
+def _attachments(conn, library_id: int) -> dict[int, list[tuple[str, int, str | None]]]:
+    out: dict[int, list[tuple[str, int, str | None]]] = {}
+    for parent, key, mode, path in conn.execute(
+        "select a.parentItemID, i.key, a.linkMode, a.path from itemAttachments a "
+        "join items i on i.itemID = a.itemID "
+        "where a.contentType = 'application/pdf' and i.libraryID = ?",
+        (library_id,),
+    ):
+        if parent is not None:
+            out.setdefault(parent, []).append((key, mode, path))
+    return out
+
+
+def resolve(data_dir: Path, zotero_key: str, link_mode: int, path: str | None):
+    """Locate an attachment on disk. Returns (Resolved, None) or (None, reason)."""
+    if link_mode not in STORED_MODES:
+        return None, "not-stored"
+
+    folder = data_dir / "storage" / zotero_key
+    if path and path.startswith(STORAGE_PREFIX):
+        target = folder / path[len(STORAGE_PREFIX):]
+    elif path is None:
+        # One real attachment has a NULL path. Recover it if the folder holds
+        # exactly one PDF; guessing between several would be worse than skipping.
+        found = sorted(folder.glob("*.pdf")) if folder.is_dir() else []
+        if len(found) != 1:
+            return None, "null-path-ambiguous" if found else "null-path-empty"
+        target = found[0]
+    else:
+        return None, "not-stored"
+
+    if not target.is_file():
+        return None, "missing-file"
+    size = target.stat().st_size
+    if size == 0:
+        return None, "empty-file"
+    return Resolved(zotero_key, link_mode, target.relative_to(data_dir).as_posix(), size), None
+
+
+def pick(citekey: str, candidates: list[Resolved]) -> tuple[Resolved, list[Resolved]]:
+    """Choose the canonical PDF. Total and deterministic, so two builds of an
+    unchanged library are identical.
+
+    Order: filename stem == citekey, then imported_file over imported_url, then
+    largest, then lowest item key.
+    """
+    def rank(c: Resolved):
+        return (
+            0 if Path(c.rel).stem == citekey else 1,
+            0 if c.link_mode == IMPORTED_FILE else 1,
+            -c.size,
+            c.zotero_key,
+        )
+
+    ordered = sorted(candidates, key=rank)
+    return ordered[0], ordered[1:]
+
+
+def build(db: Path, data_dir: Path, group_id: int = DEFAULT_GROUP_ID):
+    """Return (manifest, issues). Every manifest entry is verified to exist."""
+    conn, scratch = open_readonly(Path(db))
+    try:
+        library_id = library_id_for_group(conn, group_id)
+        citekeys = _citekeys(conn, library_id, citekey_field_id(conn))
+        attachments = _attachments(conn, library_id)
+    finally:
+        conn.close()
+        if scratch:
+            shutil.rmtree(scratch.parent, ignore_errors=True)
+
+    data_dir = Path(data_dir)
+    papers: dict[str, dict] = {}
+    issues: list[dict] = []
+
+    for item_id, citekey in sorted(citekeys.items(), key=lambda kv: kv[1]):
+        resolved: list[Resolved] = []
+        for key, mode, path in sorted(attachments.get(item_id, [])):
+            got, reason = resolve(data_dir, key, mode, path)
+            if got:
+                resolved.append(got)
+            else:
+                issues.append({"citekey": citekey, "zotero_key": key,
+                               "pdf": path or "", "reason": reason})
+        if not resolved:
+            continue
+        winner, losers = pick(citekey, resolved)
+        papers[citekey] = {"pdf": winner.rel, "zotero_key": winner.zotero_key,
+                           "bytes": winner.size}
+        issues.extend({"citekey": citekey, "zotero_key": l.zotero_key,
+                       "pdf": l.rel, "reason": "duplicate-loser"} for l in losers)
+
+    manifest = {
+        "built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "library": group_id,
+        "data_dir": data_dir.as_posix(),
+        "count": len(papers),
+        "papers": papers,
+    }
+    return manifest, issues
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", type=Path, default=DEFAULT_DB)
+    ap.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
+    ap.add_argument("--group-id", type=int, default=DEFAULT_GROUP_ID)
+    ap.add_argument("--out", type=Path, default=None,
+                    help="manifest path (default: bio_toolkit's corpus_manifest_path())")
+    ap.add_argument("--dry-run", action="store_true", help="report, write nothing")
+    args = ap.parse_args(argv)
+
+    out = args.out
+    if out is None:
+        from bio_toolkit.util.cache import corpus_manifest_path
+        out = corpus_manifest_path()
+
+    manifest, issues = build(args.db, args.data_dir, group_id=args.group_id)
+
+    by_reason: dict[str, int] = {}
+    for i in issues:
+        by_reason[i["reason"]] = by_reason.get(i["reason"], 0) + 1
+
+    print(f"data dir : {manifest['data_dir']}")
+    print(f"papers   : {manifest['count']}")
+    total = sum(p["bytes"] for p in manifest["papers"].values())
+    print(f"bytes    : {total / 2**30:.2f} GB")
+    for reason, n in sorted(by_reason.items()):
+        print(f"  {reason:<22} {n:>6}")
+
+    if args.dry_run:
+        print("\n(dry run -- nothing written)")
+        return 0
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
+    issues_path = out.with_name("manifest_issues.csv")
+    with issues_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=["citekey", "zotero_key", "pdf", "reason"])
+        w.writeheader()
+        w.writerows(issues)
+    print(f"\nwrote {out}")
+    print(f"wrote {issues_path}  ({len(issues)} rows)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
