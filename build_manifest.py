@@ -45,23 +45,47 @@ class Resolved:
     size: int
 
 
-def open_readonly(db: Path) -> tuple[sqlite3.Connection, Path | None]:
-    """Open *db* read-only, copying it first if the live file is locked.
+def _shared_copy(src: Path, dst: Path, chunk: int = 8 << 20) -> None:
+    """Byte-copy with a plain shared read.
+
+    Not shutil.copy2: that goes through CopyFile2, which fails outright on a file
+    Zotero has locked a region of. A normal read handle opens in share mode and
+    gets through.
+    """
+    with src.open("rb") as fh_in, dst.open("wb") as fh_out:
+        while block := fh_in.read(chunk):
+            fh_out.write(block)
+
+
+def open_readonly(db: Path, timeout: float = 30.0) -> tuple[sqlite3.Connection, Path | None]:
+    """Open *db* read-only, falling back to a scratch copy if it stays locked.
 
     Deliberately not `immutable=1`: that pragma promises SQLite the file cannot
     change, which is false while Zotero is running, and makes the results of a
     concurrent write undefined rather than merely stale.
 
+    *timeout* is a busy timeout, so a passing Zotero write is waited out rather
+    than treated as failure.
+
     Returns (connection, scratch_copy_or_None) so the caller can clean up.
     """
     try:
-        conn = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
+        conn = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True, timeout=timeout)
         conn.execute("select count(*) from fields").fetchone()
         return conn, None
     except sqlite3.Error:
-        scratch = Path(tempfile.mkdtemp(prefix="corpus-manifest-")) / "zotero.sqlite"
-        shutil.copy2(db, scratch)
-        return sqlite3.connect(f"file:{scratch.as_posix()}?mode=ro", uri=True), scratch
+        pass
+
+    scratch_dir = Path(tempfile.mkdtemp(prefix="corpus-manifest-"))
+    scratch = scratch_dir / "zotero.sqlite"
+    try:
+        _shared_copy(db, scratch)
+    except OSError as e:
+        shutil.rmtree(scratch_dir, ignore_errors=True)
+        raise RuntimeError(
+            f"{db} is locked and could not be copied ({e}). Close Zotero and retry."
+        ) from e
+    return sqlite3.connect(f"file:{scratch.as_posix()}?mode=ro", uri=True), scratch
 
 
 def citekey_field_id(conn: sqlite3.Connection) -> int:
