@@ -103,3 +103,73 @@ def test_build_is_deterministic(tmp_zotero):
     b, _ = _build(tmp_zotero)
     assert a["papers"] == b["papers"]
     assert list(a["papers"]) == sorted(a["papers"])
+
+
+# -- the local-API source ----------------------------------------------------
+
+def _api(key, itype, **data):
+    return {"key": key, "data": {"itemType": itype, **data}}
+
+
+def test_api_reconstructs_the_storage_path():
+    """The API reports a filename; resolve() expects a 'storage:' path."""
+    got = build_manifest.collect_from_api("", 0, items=[
+        _api("PARENT01", "journalArticle", citationKey="2001_alpha"),
+        _api("ATT00001", "attachment", parentItem="PARENT01",
+             contentType="application/pdf", linkMode="imported_file",
+             filename="2001_alpha.pdf"),
+    ])
+    assert got["2001_alpha"] == [("ATT00001", 0, "storage:2001_alpha.pdf")]
+
+
+def test_api_ignores_non_pdf_and_parentless_attachments():
+    got = build_manifest.collect_from_api("", 0, items=[
+        _api("PARENT01", "journalArticle", citationKey="2001_alpha"),
+        _api("ATT00001", "attachment", parentItem="PARENT01",
+             contentType="text/html", linkMode="imported_url", filename="x.html"),
+        _api("ATT00002", "attachment", contentType="application/pdf",
+             linkMode="imported_file", filename="orphaned.pdf"),
+    ])
+    assert got["2001_alpha"] == []
+
+
+def test_api_linked_url_carries_no_storage_path():
+    got = build_manifest.collect_from_api("", 0, items=[
+        _api("PARENT01", "journalArticle", citationKey="2001_alpha"),
+        _api("ATT00001", "attachment", parentItem="PARENT01",
+             contentType="application/pdf", linkMode="linked_url"),
+    ])
+    assert got["2001_alpha"] == [("ATT00001", 3, None)]
+
+
+def test_api_item_without_citekey_is_skipped():
+    got = build_manifest.collect_from_api("", 0, items=[
+        _api("PARENT01", "journalArticle", title="no citekey here"),
+    ])
+    assert got == {}
+
+
+def test_both_sources_agree_on_shape(tmp_zotero):
+    """collect_from_db and collect_from_api must be interchangeable."""
+    conn, _ = build_manifest.open_readonly(tmp_zotero.db)
+    db_shape = build_manifest.collect_from_db(
+        conn, build_manifest.library_id_for_group(conn, GROUP_ID))
+    conn.close()
+    api_shape = build_manifest.collect_from_api("", 0, items=[
+        _api("P1", "journalArticle", citationKey="2001_alpha"),
+        _api("AAAAAAAA", "attachment", parentItem="P1",
+             contentType="application/pdf", linkMode="imported_file",
+             filename="2001_alpha.pdf"),
+    ])
+    assert db_shape["2001_alpha"] == api_shape["2001_alpha"]
+
+
+def test_data_dir_inside_root_is_recorded_relative(tmp_path, monkeypatch):
+    monkeypatch.setenv("GENETICS_ROOT", str(tmp_path))
+    assert build_manifest.portable(tmp_path / "zotero") == "zotero"
+
+
+def test_data_dir_outside_root_stays_absolute(tmp_path, monkeypatch):
+    monkeypatch.setenv("GENETICS_ROOT", str(tmp_path / "root"))
+    elsewhere = tmp_path / "elsewhere"
+    assert build_manifest.portable(elsewhere) == elsewhere.as_posix()

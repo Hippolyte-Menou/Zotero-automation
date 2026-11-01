@@ -25,16 +25,32 @@ import build_manifest as bm
 FRONTMATTER_KEYS = ("title", "doi", "year")
 
 
-def group_citekeys(db: Path, group_id: int) -> set[str]:
-    """Every citekey in the group, whether or not it has a PDF."""
-    conn, scratch = bm.open_readonly(db)
-    try:
-        library_id = bm.library_id_for_group(conn, group_id)
-        return set(bm._citekeys(conn, library_id, bm.citekey_field_id(conn)).values())
-    finally:
-        conn.close()
-        if scratch:
-            shutil.rmtree(scratch.parent, ignore_errors=True)
+def group_citekeys(db: Path, group_id: int, source: str = "auto",
+                   api_base: str = bm.LOCAL_API) -> set[str]:
+    """Every citekey in the group, whether or not it has a PDF.
+
+    Must include metadata-only items: a paper Zotero knows but holds no bytes for
+    is emphatically not an orphan, and parking it would hide a real gap.
+
+    Same source switch as the manifest builder -- the database when it is
+    readable, the local API when Zotero holds the lock.
+    """
+    if source in ("auto", "db"):
+        try:
+            conn, scratch = bm.open_readonly(db)
+        except RuntimeError:
+            if source == "db":
+                raise
+            conn = scratch = None
+        if conn is not None:
+            try:
+                library_id = bm.library_id_for_group(conn, group_id)
+                return set(bm._citekeys(conn, library_id, bm.citekey_field_id(conn)).values())
+            finally:
+                conn.close()
+                if scratch:
+                    shutil.rmtree(scratch.parent, ignore_errors=True)
+    return set(bm.collect_from_api(api_base, group_id))
 
 
 def describe(citekey: str, mds_dir: Path) -> dict:
@@ -69,11 +85,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dest", type=Path, default=None, help="default: orphans_dir()")
     ap.add_argument("--db", type=Path, default=bm.DEFAULT_DB)
     ap.add_argument("--group-id", type=int, default=bm.DEFAULT_GROUP_ID)
+    ap.add_argument("--read-from", choices=("auto", "db", "api"), default="auto",
+                    dest="read_from",
+                    help="where to read the citekey list: auto (default) tries the "
+                         "database and falls back to Zotero's local API")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
     dest = args.dest or orphans_dir()
-    known = group_citekeys(args.db, args.group_id)
+    known = group_citekeys(args.db, args.group_id, source=args.read_from)
     orphans = find_orphans(args.source, known)
 
     print(f"group citekeys : {len(known)}")

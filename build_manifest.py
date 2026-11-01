@@ -21,13 +21,28 @@ import shutil
 import sqlite3
 import sys
 import tempfile
+import urllib.request
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
 DEFAULT_GROUP_ID = 6432168
-DEFAULT_DB = Path.home() / "Zotero" / "zotero.sqlite"
-DEFAULT_DATA_DIR = Path.home() / "Zotero"
+from bio_toolkit.util.cache import _genetics_root, zotero_data_dir
+
+DEFAULT_DATA_DIR = zotero_data_dir()
+DEFAULT_DB = DEFAULT_DATA_DIR / "zotero.sqlite"
+
+
+def portable(data_dir: Path) -> str:
+    """data_dir relative to the Genetics root when it sits inside it.
+
+    The manifest lives in OneDrive and is read on machines with different
+    usernames; an absolute C:/Users/<name>/... path resolves on only one of them.
+    """
+    try:
+        return data_dir.resolve().relative_to(_genetics_root().resolve()).as_posix()
+    except ValueError:
+        return data_dir.as_posix()
 
 # Verified against the live database: 0 imported_file, 1 imported_url,
 # 2 linked_file, 3 linked_url. Only the first two are stored under storage/.
@@ -35,6 +50,15 @@ IMPORTED_FILE, IMPORTED_URL = 0, 1
 STORED_MODES = (IMPORTED_FILE, IMPORTED_URL)
 
 STORAGE_PREFIX = "storage:"
+
+# Zotero's read-only local API. Available exactly when the database is NOT
+# readable: it is served by the running Zotero that holds the lock. The two
+# sources are complements, not alternatives.
+LOCAL_API = "http://127.0.0.1:23119/api"      # 127.0.0.1, not localhost: the
+                                              # server binds IPv4 and localhost
+                                              # resolves to ::1 on this box.
+LINK_MODES = {"imported_file": 0, "imported_url": 1,
+              "linked_file": 2, "linked_url": 3}
 
 
 @dataclass(frozen=True)
@@ -132,6 +156,62 @@ def _attachments(conn, library_id: int) -> dict[int, list[tuple[str, int, str | 
     return out
 
 
+def collect_from_db(conn, library_id: int) -> dict[str, list[tuple]]:
+    """citekey -> [(zotero_key, link_mode, path), ...] from the database."""
+    citekeys = _citekeys(conn, library_id, citekey_field_id(conn))
+    attachments = _attachments(conn, library_id)
+    out: dict[str, list[tuple]] = {}
+    for item_id, citekey in citekeys.items():
+        for key, mode, path in sorted(attachments.get(item_id, [])):
+            out.setdefault(citekey, []).append((key, mode, path))
+        out.setdefault(citekey, [])
+    return out
+
+
+def _api_items(base: str, group_id: int, limit: int = 100):
+    """Every item in the group, paginated. Read-only; Zotero must be running."""
+    start = 0
+    while True:
+        url = f"{base}/groups/{group_id}/items?limit={limit}&start={start}&format=json"
+        with urllib.request.urlopen(url, timeout=120) as resp:
+            batch = json.load(resp)
+        if not batch:
+            return
+        yield from batch
+        start += len(batch)
+        if len(batch) < limit:
+            return
+
+
+def collect_from_api(base: str, group_id: int, items=None) -> dict[str, list[tuple]]:
+    """Same shape as collect_from_db, via the local API.
+
+    The API reports a filename rather than a stored path, so the 'storage:' form
+    is reconstructed; resolve() then treats both sources identically.
+    """
+    citekey_by_key: dict[str, str] = {}
+    children: dict[str, list[tuple]] = {}
+    for item in (items if items is not None else _api_items(base, group_id)):
+        data = item.get("data", {})
+        if data.get("itemType") == "attachment":
+            if data.get("contentType") != "application/pdf":
+                continue
+            parent = data.get("parentItem")
+            if not parent:
+                continue
+            mode = LINK_MODES.get(data.get("linkMode"), -1)
+            name = data.get("filename")
+            path = f"{STORAGE_PREFIX}{name}" if name and mode in STORED_MODES else None
+            children.setdefault(parent, []).append((item["key"], mode, path))
+        elif data.get("citationKey"):
+            citekey_by_key[item["key"]] = data["citationKey"]
+
+    out: dict[str, list[tuple]] = {}
+    for key, citekey in citekey_by_key.items():
+        out.setdefault(citekey, []).extend(sorted(children.get(key, [])))
+    return out
+
+
 def resolve(data_dir: Path, zotero_key: str, link_mode: int, path: str | None):
     """Locate an attachment on disk. Returns (Resolved, None) or (None, reason)."""
     if link_mode not in STORED_MODES:
@@ -177,25 +257,42 @@ def pick(citekey: str, candidates: list[Resolved]) -> tuple[Resolved, list[Resol
     return ordered[0], ordered[1:]
 
 
-def build(db: Path, data_dir: Path, group_id: int = DEFAULT_GROUP_ID):
-    """Return (manifest, issues). Every manifest entry is verified to exist."""
-    conn, scratch = open_readonly(Path(db))
-    try:
-        library_id = library_id_for_group(conn, group_id)
-        citekeys = _citekeys(conn, library_id, citekey_field_id(conn))
-        attachments = _attachments(conn, library_id)
-    finally:
-        conn.close()
-        if scratch:
-            shutil.rmtree(scratch.parent, ignore_errors=True)
+def build(db: Path, data_dir: Path, group_id: int = DEFAULT_GROUP_ID,
+          source: str = "auto", api_base: str = LOCAL_API):
+    """Return (manifest, issues). Every manifest entry is verified to exist.
+
+    *source*: 'db' reads zotero.sqlite, 'api' the local read-only API, 'auto'
+    tries the database and falls back to the API when Zotero holds the lock --
+    which is precisely when the API is up.
+    """
+    by_citekey: dict[str, list[tuple]] | None = None
+    if source in ("auto", "db"):
+        try:
+            conn, scratch = open_readonly(Path(db))
+        except RuntimeError:
+            if source == "db":
+                raise
+            conn = scratch = None
+        if conn is not None:
+            try:
+                by_citekey = collect_from_db(conn, library_id_for_group(conn, group_id))
+                used = "database"
+            finally:
+                conn.close()
+                if scratch:
+                    shutil.rmtree(scratch.parent, ignore_errors=True)
+    if by_citekey is None:
+        by_citekey = collect_from_api(api_base, group_id)
+        used = "local API"
+    print(f"source   : {used}", file=sys.stderr)
 
     data_dir = Path(data_dir)
     papers: dict[str, dict] = {}
     issues: list[dict] = []
 
-    for item_id, citekey in sorted(citekeys.items(), key=lambda kv: kv[1]):
+    for citekey in sorted(by_citekey):
         resolved: list[Resolved] = []
-        for key, mode, path in sorted(attachments.get(item_id, [])):
+        for key, mode, path in by_citekey[citekey]:
             got, reason = resolve(data_dir, key, mode, path)
             if got:
                 resolved.append(got)
@@ -213,7 +310,7 @@ def build(db: Path, data_dir: Path, group_id: int = DEFAULT_GROUP_ID):
     manifest = {
         "built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "library": group_id,
-        "data_dir": data_dir.as_posix(),
+        "data_dir": portable(data_dir),
         "count": len(papers),
         "papers": papers,
     }
@@ -228,6 +325,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--group-id", type=int, default=DEFAULT_GROUP_ID)
     ap.add_argument("--out", type=Path, default=None,
                     help="manifest path (default: bio_toolkit's corpus_manifest_path())")
+    ap.add_argument("--source", choices=("auto", "db", "api"), default="auto",
+                    help="auto (default): database, falling back to the local API")
     ap.add_argument("--dry-run", action="store_true", help="report, write nothing")
     args = ap.parse_args(argv)
 
@@ -236,7 +335,8 @@ def main(argv: list[str] | None = None) -> int:
         from bio_toolkit.util.cache import corpus_manifest_path
         out = corpus_manifest_path()
 
-    manifest, issues = build(args.db, args.data_dir, group_id=args.group_id)
+    manifest, issues = build(args.db, args.data_dir, group_id=args.group_id,
+                             source=args.source)
 
     by_reason: dict[str, int] = {}
     for i in issues:

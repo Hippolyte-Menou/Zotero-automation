@@ -90,3 +90,21 @@ def test_rerun_is_idempotent(tmp_path, tmp_zotero, monkeypatch):
     with (dest / "orphans.csv").open(encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     assert rows[0]["status"] == "already-parked"        # never silently overwritten
+
+
+def test_group_citekeys_includes_metadata_only_items(tmp_zotero):
+    """2005_epsilon has no attachment at all; it must still count as known,
+    or its mirror file would be parked as an orphan it is not."""
+    got = park_orphans.group_citekeys(tmp_zotero.db, 6432168, source="db")
+    assert "2005_epsilon" in got
+    assert "2001_alpha" in got
+
+
+def test_group_citekeys_falls_back_to_api(monkeypatch, tmp_path):
+    """When the database is locked, the API answers -- it is served by the very
+    Zotero holding the lock."""
+    monkeypatch.setattr(park_orphans.bm, "open_readonly",
+                        lambda *a, **k: (_ for _ in ()).throw(RuntimeError("locked")))
+    monkeypatch.setattr(park_orphans.bm, "collect_from_api",
+                        lambda *a, **k: {"from_api": [], "other": []})
+    assert park_orphans.group_citekeys(tmp_path / "nope.sqlite", 1) == {"from_api", "other"}
