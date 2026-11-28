@@ -473046,6 +473046,469 @@
         "per_topic": []
       },
       "openalex_failed_requests": 0
+    },
+    {
+      "timestamp": "2026-11-28T15:53:40Z",
+      "pipelines": {
+        "genes": false,
+        "topics": true
+      },
+      "genes": {
+        "totals": {
+          "found": 0,
+          "new": 0,
+          "added": 0,
+          "failed": 0,
+          "cit_candidates": 0,
+          "cit_added": 0,
+          "recent_added": 0
+        },
+        "per_gene": []
+      },
+      "topics": {
+        "totals": {
+          "found": 2310,
+          "new": 0,
+          "added": 0,
+          "failed": 0,
+          "cit_candidates": 2,
+          "cit_added": 1,
+          "recent_added": 5
+        },
+        "per_topic": [
+          {
+            "name": "1 - Anatomy/Outer coat",
+            "found": 79,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Middle coat",
+            "found": 82,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Inner coat",
+            "found": 99,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Transparent media",
+            "found": 54,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Adnexal structures",
+            "found": 43,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Vascularization and innervation",
+            "found": 46,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Orbit",
+            "found": 30,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Specialized microanatomy",
+            "found": 7,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "1 - Anatomy/Comparative anatomy",
+            "found": 0,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Developmental timeline",
+            "found": 53,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Developmental genetics",
+            "found": 30,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Optic vesicle",
+            "found": 78,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Coat differentiation",
+            "found": 145,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Derived structures",
+            "found": 114,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Adnexal development",
+            "found": 78,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "2 - Embryology/Ocular malformations",
+            "found": 77,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Visual physiology",
+            "found": 64,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Transparent media physiology",
+            "found": 10,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Accommodation",
+            "found": 75,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Pupillary physiology",
+            "found": 62,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Ocular motility",
+            "found": 42,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Lacrimal system",
+            "found": 8,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Intraocular pressure",
+            "found": 110,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Ocular vascular physiology",
+            "found": 60,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Ocular neurophysiology",
+            "found": 46,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Ocular aging",
+            "found": 2,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "3 - Physiology/Ocular chronobiology",
+            "found": 0,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Visual function",
+            "found": 71,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Anterior segment examination",
+            "found": 75,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Posterior segment examination",
+            "found": 20,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Ocular imaging",
+            "found": 59,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Neuro-ophthalmologic examinations",
+            "found": 57,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Ocular surface examinations",
+            "found": 78,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Binocular vision",
+            "found": 30,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Genetic testing",
+            "found": 15,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Specialized functional testing",
+            "found": 67,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "4 - Examinations/Emerging technologies",
+            "found": 62,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "5 - Pathologies/Albinism",
+            "found": 67,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 1
+          },
+          {
+            "name": "5 - Pathologies/Ocular developmental anomalies",
+            "found": 61,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "5 - Pathologies/Congenital cataracts",
+            "found": 16,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          },
+          {
+            "name": "5 - Pathologies/Corneal dystrophies",
+            "found": 28,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 1,
+            "cit_added": 1,
+            "recent_added": 1
+          },
+          {
+            "name": "5 - Pathologies/Retinal dystrophies",
+            "found": 56,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 1,
+            "cit_added": 0,
+            "recent_added": 3
+          },
+          {
+            "name": "5 - Pathologies/Vitreoretinopathies",
+            "found": 54,
+            "new": 0,
+            "added": 0,
+            "failed": 0,
+            "cit_candidates": 0,
+            "cit_added": 0,
+            "recent_added": 0
+          }
+        ]
+      },
+      "openalex_failed_requests": 0
     }
   ]
 }
