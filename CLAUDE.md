@@ -155,6 +155,14 @@ Each auto-detects the vault root and writes its output back here by default
 `--output PATH`. Run them from the vault when the gene list or taxonomy changes,
 then commit the regenerated YAML in this repo.
 
+A rebuild keeps only what each file's header lists as preserved: per-gene
+`exclude_text` in genes.yml; top-level config, category 1-4 keywords/exclusions,
+category 5 `clinical_keywords` + per-sub-topic `max_results`, and hand-curated
+`en_keywords` in topics.yml. Gene `tags` are regenerated from vault pathology tags;
+`blocked_aliases` and category 5 per-sub-topic `exclusions_text` are not listed as
+preserved. After hand-editing any of those here, mirror the change in the vault
+generator/taxonomy source, or re-check the file after the next rebuild.
+
 ## Environment variables
 
 | Variable | Required | Purpose |
@@ -217,6 +225,30 @@ python -m http.server 8000 -d site
 - `zotero_client.py` `add_relations_batch(edges)` replaces the old per-edge `add_relations`: it builds a symmetric adjacency from `{item_key: {related_keys}}` and fetches/patches each affected item at most once, throttled by `self.delay`
 - `dedup_library.py` apply phase re-fetches each item's current version before update/delete (avoids HTTP 412 on stale versions) and deletes a duplicate only after its children are confirmed fetched and fully reparented (a parent delete trashes its children, so a failed reparent blocks the delete); credentials come from `bio_toolkit.config` like the rest of the project
 
+## Gotchas
+
+- **Multi-word HGNC aliases explode OpenAlex queries.** `bio_toolkit`
+  `OpenAlexClient.search_gene` joins search terms with `" OR "` unquoted (unlike
+  `_tags_to_keywords`), so a descriptive alias like "peripherin 2" becomes loose
+  tokens (PRPH2: ~455k hits unquoted vs ~930 quoted). The real fix belongs in
+  bio_toolkit (quote any term containing a space). Until it lands, add every
+  multi-word alias to that gene's `blocked_aliases`.
+- **The group library (6432168) cannot hold linked-file attachments** - a Zotero
+  data-model rule, not a permissions issue. Never attempt `linked_file` creates on
+  the group. Its file storage has also been full (uploads return HTTP 413 "would
+  exceed quota"); check before planning stored uploads.
+- **Zotero owns the PDF bytes.** `build_manifest.py` publishes citekey -> PDF in
+  `cache/corpus_manifest.json`; downstream tools resolve through
+  `bio_toolkit.util.corpus` (`pdf_for(citekey)`), never by walking a folder.
+  A `linked_url` attachment with a `file://` URL is group-legal but non-standard
+  (no Zotero reader/annotations); use it only if the user asks.
+- **Never run bulk attachment operations (rename, ZotMoov move) with Zotero
+  auto-sync on** - it once corrupted ~138 items.
+- Zotero's data dir is `<Genetics root>/zotero/` (`bio_toolkit.util.cache.zotero_data_dir()`,
+  override `ZOTERO_DATA_DIR`). `storage/` syncs through OneDrive; `zotero.sqlite` is
+  excluded from sync, one per machine. The Linked Attachment Base Directory is
+  `../../literature/`.
+
 ## Dependencies
 
 Python 3.10+. Install: `pip install -r requirements.txt`
@@ -232,6 +264,10 @@ line in each workflow's "Install dependencies" step (bump that SHA -- or switch
 to `@master` -- when the toolkit changes). It is **not** on PyPI and
 intentionally **not** in `requirements.txt`, so a local
 `pip install -r requirements.txt` won't clobber an editable install.
+
+Credentials come from `bio_toolkit.config`: `zotero_api_key()` reads
+`ZOTERO_API_KEY` or the gitignored `../tools/config/zotero_api_key.secret`; the group
+id is `bio_toolkit.config.ZOTERO_GROUP_ID`.
 
 <!-- rtk-instructions v2 -->
 # RTK (Rust Token Killer) - Token-Optimized Commands
