@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-22T09:48:40Z",
+  "generated_at": "2026-11-29T10:18:59Z",
   "threshold_k": 0,
-  "total_evaluated": 32125,
-  "total_flagged": 556,
+  "total_evaluated": 32691,
+  "total_flagged": 560,
   "total_dismissed": 0,
-  "total_unresolvable": 59,
+  "total_unresolvable": 62,
   "hierarchy": {
     "1 - Anatomy": [
       "Adnexal structures",
@@ -2541,6 +2541,36 @@
       ],
       "category": "6 - Genes",
       "subcollection": "OTX2"
+    },
+    {
+      "pmid": "42704299",
+      "doi": "10.1039/d6dt01830k",
+      "zotero_key": "GE65HFET",
+      "title": "A Bi 2 Te 3 /Te heterojunction cathode with an insertion/conversion dual-mechanism for high-capacity aqueous zinc-ion batteries",
+      "authors": [
+        [
+          "江",
+          "刘"
+        ],
+        [
+          "Daohong",
+          "Zhang"
+        ],
+        [
+          "Qiufan",
+          "Wang"
+        ]
+      ],
+      "journal": "Dalton Transactions",
+      "year": "2026",
+      "abstract": "The topological insulator Bi2Te3 has attracted significant attention in zinc-ion batteries (ZIBs) due to its unique quantum effects and high theoretical capacity. However, its practical application is hindered by the severe volume expansion during Zn2+ insertion/extraction and sluggish reaction kinetics. Herein, we report the rational construction of a Bi2Te3/Te heterostructure via in situ integration of conversion-type active tellurium, serving as an advanced dual-electric-field in situ induced insertion/conversion dual-mechanism heterointerface cathode for aqueous zinc-ion batteries. Experimental characterization and first-principles density functional theory (DFT) calculations reveal that the heterojunction induces a semiconductor-to-metal transition, resulting in significantly enhanced intrinsic conductivity and accelerated Zn2+/H+ adsorption. Consequently, both the electrochemical kinetics and structural stability are markedly improved. The energy storage mechanism involves not only the synergistic insertion of Zn2+/H+ but also an additional conversion reaction between Te0 and Te2- species. Owing to these advantages, the Bi2Te3/Te cathode delivers a high specific capacity of 294 mAh g-1 at 2 A g-1, excellent rate capability, and reliable cycling stability. Moreover, the assembled flexible quasi-solid-state battery maintains stable electrochemical performance and mechanical integrity under repeated bending conditions. This work provides valuable insights into the design of high-performance heterostructured cathodes for aqueous ZIBs.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "NAA10"
     },
     {
       "pmid": "40007671",
@@ -5307,52 +5337,6 @@
       ],
       "category": "6 - Genes",
       "subcollection": "NAA15"
-    },
-    {
-      "pmid": "42316211",
-      "doi": "10.1186/s12964-026-03006-8",
-      "zotero_key": "JH7JT7ZQ",
-      "title": "Bardet-Biedl syndrome 1 mutations differentially impact BBSome integrity and ciliary trafficking",
-      "authors": [
-        [
-          "Kristyna",
-          "Maskova"
-        ],
-        [
-          "Hana",
-          "Hajsmanova"
-        ],
-        [
-          "Sofiia",
-          "Bykova"
-        ],
-        [
-          "Sindija",
-          "Smite"
-        ],
-        [
-          "Avishek",
-          "Prasai"
-        ],
-        [
-          "Daniel",
-          "Rozbeský"
-        ],
-        [
-          "Martina",
-          "Huranová"
-        ]
-      ],
-      "journal": "Cell Communication and Signaling",
-      "year": "2026",
-      "abstract": "BACKGROUND: Bardet-Biedl syndrome is a pleiotropic ciliopathy marked by retinal degeneration, obesity, polydactyly, renal and reproductive anomalies, and cognitive impairment. BBS1, the most frequently mutated gene in Bardet-Biedl syndrome, encodes a key component of the BBSome complex, which is essential for ciliary membrane trafficking. Although BBS1 is known to be essential for proper BBSome function, the effects of disease-associated BBS1 variants on its activity remain incompletely understood. METHODS: In this study, we examined how patient-derived BBS1 mutations affect BBSome integrity and its role in cargo transport within primary cilia. RESULTS: Our results show that particular BBS1 mutations interfere with distinct stages of BBSome assembly and trafficking. While M390R disrupts initial pre-BBSome assembly at pericentriolar satellites, E224K impairs both the maturation of the pre-BBSome into the BBSome and its movement from pericentriolar satellites to the cilium. In contrast, the R160Q variant preserves BBSome assembly and permits its localization to cilia. It specifically weakens the BBSome-GPCR interaction mediated by TOM1L2, resulting in defective GPR161 export and increased ciliary IFT turnover. CONCLUSIONS: Overall, our study establishes a mechanistic framework linking specific BBS1 mutations to distinct defects in BBSome assembly and function. This framework defines functional classes of BBS1 variants and provides deeper insight into the molecular mechanism and severity of Bardet-Biedl syndrome.",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [
-        "source:recent"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "BBS1"
     },
     {
       "pmid": "41766136",
@@ -8682,6 +8666,44 @@
       "subcollection": "MYOC"
     },
     {
+      "pmid": "43070036",
+      "doi": "10.1002/jhm.70557",
+      "zotero_key": "ABG6NFQV",
+      "title": "Disparities by insurance type across pediatric readmission/emergency revisit measures: A cross‐sectional study",
+      "authors": [
+        [
+          "Katherine A.",
+          "Nash"
+        ],
+        [
+          "Isabella",
+          "Zaniletti"
+        ],
+        [
+          "Matt",
+          "Hall"
+        ],
+        [
+          "Naomi S.",
+          "Bardach"
+        ],
+        [
+          "Sunitha Vemula",
+          "Kaiser"
+        ]
+      ],
+      "journal": "Journal of Hospital Medicine",
+      "year": "2026",
+      "abstract": "BACKGROUND/OBJECTIVES: National quality programs do not address disparities in pediatric readmissions, though equity is a key domain of healthcare quality. Across 15 pediatric readmission and readmission/emergency revisit (henceforth \"revisit\") measures, we illustrated an approach to detecting disparities by insurance type and identified the proportion of hospitals meeting a standard for high performance. METHODS: Cross-sectional study of 75 U.S. children's hospitals in the 2023 Pediatric Inpatient Essentials administrative database. We characterized differences in readmission/revisit rates between Medicaid- and commercially insured patients across 15 all-condition and condition-specific measures. We defined disparities at the population- (aggregate sample) and hospital-level, as an absolute rate difference (ARD) <-1% between commercially- and Medicaid-insured visits. We defined hospital-level high performance as: (a) high quality (i.e., lower/better than population median); and (b) low disparities, (i.e., ARD < measure-specific cutoff). RESULTS: At the population-level, overall readmission rates ranged between 3.1% (30-day asthma readmissions) to 14.8% (30-day all-condition revisits). For 14/15 measures, rates were higher (worse) for patients with Medicaid compared to commercial insurance. Five candidate disparities measures met our definition for population- and hospital-level disparities: (1) adjusted 30-day readmissions, (2) 14-day revisits, (3) 30-day revisits, (4) 30-day pneumonia readmissions, and (5) 30-day diabetic ketoacidosis (DKA) readmissions. DKA had the highest hospital-level disparities (median hospital-level ARD: 3.5%). The 14-day revisit measure had the highest proportion of high-performing hospitals (10/54). CONCLUSIONS: Medicaid-insured children had substantially higher readmission/revisit rates than commercially insured children across multiple measures. All-condition measures and the DKA readmission measure are potentially high-yield targets for disparities-focused quality improvement efforts.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "NAA10"
+    },
+    {
       "pmid": "",
       "doi": "10.1152/jn.1986.55.5.896",
       "zotero_key": "JEZFK267",
@@ -9719,6 +9741,64 @@
       ],
       "category": "6 - Genes",
       "subcollection": "CLRN1"
+    },
+    {
+      "pmid": "42623714",
+      "doi": "10.1016/j.vaccine.2026.129065",
+      "zotero_key": "S9DXSH46",
+      "title": "Ethiopia missed opportunities for vaccination study: Cluster-randomized evaluation of 5-dose measles vaccine vials and a flexible open-vial policy, 2021–2022",
+      "authors": [
+        [
+          "Aaron Stuart",
+          "Wallace"
+        ],
+        [
+          "Ciara E",
+          "Sugerman"
+        ],
+        [
+          "Bezawit",
+          "Getachew"
+        ],
+        [
+          "Almea M.",
+          "Matanock"
+        ],
+        [
+          "Mekonnen",
+          "Admassu"
+        ],
+        [
+          "Tesfaye",
+          "Kassahun"
+        ],
+        [
+          "Habtamu",
+          "Teklie"
+        ],
+        [
+          "Mulat",
+          "Nigus"
+        ],
+        [
+          "Yohannes Lakew",
+          "Tefera"
+        ],
+        [
+          "Melkamu Ayalew",
+          "Kokebie"
+        ]
+      ],
+      "journal": "Vaccine",
+      "year": "2026",
+      "abstract": "",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "NAA10"
     },
     {
       "pmid": "42146989",
@@ -23294,6 +23374,48 @@
       "subcollection": "FBN1"
     },
     {
+      "pmid": "43051443",
+      "doi": "10.1016/j.envpol.2026.129579",
+      "zotero_key": "HS6WEPF3",
+      "title": "Uranium Removal and Integrated Physiological, Surface Chemical and Multi-omics Responses of Aspergillus niger under Uranium Exposure",
+      "authors": [
+        [
+          "Han",
+          "Meng-wei"
+        ],
+        [
+          "Bin",
+          "Dong"
+        ],
+        [
+          "Bin",
+          "Xing"
+        ],
+        [
+          "Yongbin",
+          "Zhu"
+        ],
+        [
+          "Hailing",
+          "Xi"
+        ],
+        [
+          "San-ping",
+          "Zhao"
+        ]
+      ],
+      "journal": "Environmental Pollution",
+      "year": "2026",
+      "abstract": "",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RNU2-2"
+    },
+    {
       "pmid": "42188723",
       "doi": "10.1097/icb.0000000000001828",
       "zotero_key": "R56TD35J",
@@ -23718,6 +23840,44 @@
       ],
       "category": "5 - Pathologies",
       "subcollection": "Aniridia"
+    },
+    {
+      "pmid": "43070568",
+      "doi": "10.70962/ascia2026abstract.p137",
+      "zotero_key": "ZUJQ4TIA",
+      "title": "When Immunodeficiency and Autoimmunity Collide: Baricitinib for Alopecia Areata in RNU4ATAC-Opathy",
+      "authors": [
+        [
+          "Clare E.",
+          "Mahon"
+        ],
+        [
+          "Tiarni",
+          "Templeton"
+        ],
+        [
+          "Annie",
+          "McCaughan"
+        ],
+        [
+          "Peter B.",
+          "McNaughton"
+        ],
+        [
+          "Nerilee",
+          "Wall"
+        ]
+      ],
+      "journal": "Journal of Human Immunity",
+      "year": "2026",
+      "abstract": "INTRODUCTION: RNU4ATAC-opathy comprises a spectrum of rare disorders caused by pathogenic variants affecting the minor spliceosome and is associated with growth restriction, skeletal dysplasia, hearing impairment, and immunodeficiency. Autoimmune manifestations are increasingly recognised but remain poorly characterised, and JAK inhibition has not previously been reported in this condition. Given the underlying immunodeficiency, it poses a unique dilemma when autoimmune manifestations arise, since immunomodulatory treatments carry increased infection risk in an already immunocompromised host. METHOD: We describe a 9-year-old male with genetically confirmed RNU4ATAC-opathy who developed alopecia areata universalis and was treated with the JAK inhibitor baricitinib. RESULTS: A 9-year-old boy with compound heterozygous pathogenic RNU4ATAC variants (n.13C>T and n.117A>G) had a complex phenotype including growth restriction, atopic dermatitis, epiphyseal dysplasia, bronchiectasis, and humoral immunodeficiency. In 2026, he presented with rapidly progressive alopecia areata, ultimately resulting in alopecia totalis, with complete loss of scalp hair, eyebrows, and eyelashes. Following multidisciplinary discussion, baricitinib was commenced at 4 mg daily. At just 8 weeks of treatment, there was marked regrowth of scalp hair with minimal activity seen on trichoscopy, and regrowth of eyebrows and eyelashes. Concurrent improvement in eczema was also observed, with an Eczema Area and Severity Index (EASI) of 0 at 8 weeks of therapy. Therapy was well tolerated without opportunistic infection, significant laboratory abnormalities, or treatment-limiting adverse effects. An infective exacerbation of bronchiectasis occurred shortly after treatment initiation; however, it responded to escalation of antimicrobial therapy without requiring cessation of baricitinib. CONCLUSION: This case demonstrates successful treatment of alopecia areata universalis with baricitinib in a child with RNU4ATAC-opathy and hypogammaglobulinaemia. JAK inhibition may represent a promising therapeutic option for alopecia areata among patients with RNU4ATAC-related spliceosomeopathies and highlights the emerging role of immune dysregulation within this group of inborn errors of immunity.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RNU4ATAC"
     },
     {
       "pmid": "37088422",
