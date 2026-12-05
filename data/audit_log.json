@@ -229911,5 +229911,1625 @@
    "screener": "haiku",
    "adjudicator": "sonnet"
   }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:31238444",
+  "key": "G4QMSK8U",
+  "gene_or_topic": "ZEB1",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:31546535",
+  "key": "CFFXP28T",
+  "gene_or_topic": "ZEB1",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:43112531",
+  "key": "GU94KU96",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:41690072",
+  "key": "WEHVAGQ6",
+  "gene_or_topic": "ATF6",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21115004",
+  "pmid": "21115004",
+  "gene_or_topic": "CRYBB2, CRYAB, CRYBB2, Derived structures",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7264793",
+  "pmid": "7264793",
+  "gene_or_topic": "COL11A1, COL2A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7077624",
+  "pmid": "7077624",
+  "gene_or_topic": "COL11A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4420090",
+  "pmid": "4420090",
+  "gene_or_topic": "COL11A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:1292010",
+  "pmid": "1292010",
+  "gene_or_topic": "TYR",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:31836750",
+  "pmid": "31836750",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:25337878",
+  "pmid": "25337878",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19398034",
+  "pmid": "19398034",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:20053664",
+  "pmid": "20053664",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17477921",
+  "pmid": "17477921",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18611979",
+  "pmid": "18611979",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7721875",
+  "pmid": "7721875",
+  "gene_or_topic": "COL11A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:29063836",
+  "pmid": "29063836",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:22521365",
+  "pmid": "22521365",
+  "gene_or_topic": "CRYAB",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:26200502",
+  "pmid": "26200502",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:27653836",
+  "pmid": "27653836",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21498618",
+  "pmid": "21498618",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:2515072",
+  "pmid": "2515072",
+  "gene_or_topic": "CHST6",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10711714",
+  "pmid": "10711714",
+  "gene_or_topic": "CNGA1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:33302512",
+  "pmid": "33302512",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:31201163",
+  "pmid": "31201163",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:30733658",
+  "pmid": "30733658",
+  "gene_or_topic": "COL2A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:42806975",
+  "pmid": "42806975",
+  "gene_or_topic": "ARID1B",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6477248",
+  "pmid": "6477248",
+  "gene_or_topic": "OAT",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7298261",
+  "pmid": "7298261",
+  "gene_or_topic": "OAT",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9134546",
+  "pmid": "9134546",
+  "gene_or_topic": "BBS1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10831213",
+  "pmid": "10831213",
+  "gene_or_topic": "BBS1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:11773033",
+  "pmid": "11773033",
+  "gene_or_topic": "BFSP2, CRYBA1, CRYBB3, CRYGB, CRYGS",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:39773557",
+  "pmid": "39773557",
+  "gene_or_topic": "CIB2, CLRN1, PCDH15",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:42264090",
+  "pmid": "42264090",
+  "gene_or_topic": "BFSP2, CRYBA1, CRYBA4, CRYGD, CRYGS",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:30446612",
+  "pmid": "30446612",
+  "gene_or_topic": "CEP290",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:28246385",
+  "pmid": "28246385",
+  "gene_or_topic": "ZEB1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16809844",
+  "pmid": "16809844",
+  "gene_or_topic": "TACSTD2, TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12034705",
+  "pmid": "12034705",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16434404",
+  "pmid": "16434404",
+  "gene_or_topic": "COL18A1, TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9008168",
+  "pmid": "9008168",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8024701",
+  "pmid": "8024701",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19117985",
+  "pmid": "19117985",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10511567",
+  "pmid": "10511567",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9112985",
+  "pmid": "9112985",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9389772",
+  "pmid": "9389772",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15838722",
+  "pmid": "15838722",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:2003794",
+  "pmid": "2003794",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8970027",
+  "pmid": "8970027",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15778599",
+  "pmid": "15778599",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17982422",
+  "pmid": "17982422",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9893797",
+  "pmid": "9893797",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16612638",
+  "pmid": "16612638",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9797942",
+  "pmid": "9797942",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:28988748",
+  "pmid": "28988748",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9541545",
+  "pmid": "9541545",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19001012",
+  "pmid": "19001012",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21617751",
+  "pmid": "21617751",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8160373",
+  "pmid": "8160373",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19933198",
+  "pmid": "19933198",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12072720",
+  "pmid": "12072720",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:26509759",
+  "pmid": "26509759",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16783153",
+  "pmid": "16783153",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:27088344",
+  "pmid": "27088344",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15017378",
+  "pmid": "15017378",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:20806046",
+  "pmid": "20806046",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9479007",
+  "pmid": "9479007",
+  "gene_or_topic": "OPN1LW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:38762008",
+  "pmid": "38762008",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:35662033",
+  "pmid": "35662033",
+  "gene_or_topic": "TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:22732407",
+  "pmid": "22732407",
+  "gene_or_topic": "Genetic testing, OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:23322568",
+  "pmid": "23322568",
+  "gene_or_topic": "ARR3, OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19421413",
+  "pmid": "19421413",
+  "gene_or_topic": "Retinal dystrophies, AIPL1, OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:1980096",
+  "pmid": "1980096",
+  "gene_or_topic": "OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15197065",
+  "pmid": "15197065",
+  "gene_or_topic": "OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:27447086",
+  "pmid": "27447086",
+  "gene_or_topic": "AIPL1, OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:39900645",
+  "pmid": "39900645",
+  "gene_or_topic": "OPN1MW, RPE65",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15953640",
+  "pmid": "15953640",
+  "gene_or_topic": "OPN1LW, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:26010655",
+  "pmid": "26010655",
+  "gene_or_topic": "ELP4",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:41043518",
+  "pmid": "41043518",
+  "gene_or_topic": "BEST1, CYP1B1, MYOC",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:26205093",
+  "pmid": "26205093",
+  "gene_or_topic": "COL4A1, DCN",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:33039401",
+  "pmid": "33039401",
+  "gene_or_topic": "BEST1, OPN1MW",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9780098",
+  "pmid": "9780098",
+  "gene_or_topic": "CHST6, TGFBI",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12907679",
+  "pmid": "12907679",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:25324390",
+  "pmid": "25324390",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15564283",
+  "pmid": "15564283",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18509027",
+  "pmid": "18509027",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:24526438",
+  "pmid": "24526438",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19029375",
+  "pmid": "19029375",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:25878489",
+  "pmid": "25878489",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:20411394",
+  "pmid": "20411394",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16940553",
+  "pmid": "16940553",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:23633665",
+  "pmid": "23633665",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:23207577",
+  "pmid": "23207577",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17898294",
+  "pmid": "17898294",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16600174",
+  "pmid": "16600174",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:30628889",
+  "pmid": "30628889",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18955594",
+  "pmid": "18955594",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21203346",
+  "pmid": "21203346",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:27519691",
+  "pmid": "27519691",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21921978",
+  "pmid": "21921978",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:24328569",
+  "pmid": "24328569",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:31263784",
+  "pmid": "31263784",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19372599",
+  "pmid": "19372599",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:26333019",
+  "pmid": "26333019",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:41627933",
+  "pmid": "41627933",
+  "gene_or_topic": "BEST1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18000879",
+  "pmid": "18000879",
+  "gene_or_topic": "BBS1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18766993",
+  "pmid": "18766993",
+  "gene_or_topic": "BBS1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:23870701",
+  "pmid": "23870701",
+  "gene_or_topic": "BBS1, CC2D2A, CEP290, PCDH15, RPGRIP1L",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:34:46Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:40076845",
+  "pmid": "40076845",
+  "gene_or_topic": "CIB2, USH1G",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
  }
 ]
