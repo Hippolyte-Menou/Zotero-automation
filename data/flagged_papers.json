@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T10:18:59Z",
+  "generated_at": "2026-12-06T10:15:18Z",
   "threshold_k": 0,
-  "total_evaluated": 32691,
-  "total_flagged": 560,
+  "total_evaluated": 33646,
+  "total_flagged": 556,
   "total_dismissed": 0,
   "total_unresolvable": 62,
   "hierarchy": {
@@ -108,6 +108,7 @@
       "CHD7",
       "CHM",
       "CLRN1",
+      "CNGA1",
       "COL11A1",
       "COL18A1",
       "COL2A1",
@@ -2541,6 +2542,44 @@
       ],
       "category": "6 - Genes",
       "subcollection": "OTX2"
+    },
+    {
+      "pmid": "43112521",
+      "doi": "10.1097/icb.0000000000002023",
+      "zotero_key": "6K3G9RNK",
+      "title": "A 6-week-old Female with Bilateral Leukocoria",
+      "authors": [
+        [
+          "Jimmy",
+          "Chen"
+        ],
+        [
+          "Michael",
+          "Heyang"
+        ],
+        [
+          "Patrick",
+          "Lavalle"
+        ],
+        [
+          "Alexander M.",
+          "Holtz"
+        ],
+        [
+          "Shizuo",
+          "Mukai"
+        ]
+      ],
+      "journal": "Retinal Cases & Brief Reports",
+      "year": "2026",
+      "abstract": "PURPOSE: To report a novel case of Norrie disease in a female infant with a heterozygous pathogenic loss-of-function variant in the NDP gene with 100:0 X-chromosome inactivation. METHODS: Multimodal imaging including external photography, anterior segment photography, ultrasound biomicroscopy, A-scan, and B-scan ultrasound were performed. Genetic testing including Trio exome sequencing, karyotype, and X-chromsome inactivation test was also obtained. RESULTS: A 6-week-old girl with no family history and born full term was referred to the Pediatric Retina Service at Massachusetts Eye and Ear for bilateral leukocoria. Examination under anesthesia revealed diffuse central corneal haze, flat anterior chamber, iris atrophy with prominent radial vessels, and dense cataract bilaterally. There was no view to the posterior segment. Ultrasound biomicroscopy revealed intumescent cataractous lens with anterior dislocation and complete shallowing of the anterior chamber bilaterally. B-scan ultrasound showed closed-funnel total detachment and dense vitreous hemorrhage bilaterally, and a smaller irregular globe contour of the left eye. Genetic testing demonstrated a heterozygous de novo pathogenic variant in the NDP gene (p.Met1? (ATG>GTG): c.1 A>G in exon 2) on the X chromosome and a normal karyotype (46XX). An X-chromosome inactivation study revealed complete 100:0 X-chromosome inactivation. CONCLUSIONS: Rare cases of severe Norrie disease have been seen in female infants, but underlying genetic mechanisms are not clearly understood. Complete 100:0 X-chromosome inactivation shown by the X-chromosome inactivation test explains one way in which the pathogenic variant in the NDP gene can be fully expressed resulting in the severe phenotype consistent with Norrie disease in this child.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "NDP"
     },
     {
       "pmid": "42704299",
@@ -5763,6 +5802,72 @@
       "subcollection": "Corneal dystrophy, lattice"
     },
     {
+      "pmid": "42981849",
+      "doi": "10.1016/j.thromres.2026.109859",
+      "zotero_key": "I423VR3V",
+      "title": "Bleeding risks with direct oral anticoagulants versus aspirin: Comparison of intention-to-treat versus on-treatment meta-analyses",
+      "authors": [
+        [
+          "Michael Ke",
+          "Wang"
+        ],
+        [
+          "David",
+          "Conen"
+        ],
+        [
+          "P J",
+          "Devereaux"
+        ],
+        [
+          "Geethan",
+          "Baskaran"
+        ],
+        [
+          "Ghazal",
+          "Razeghi"
+        ],
+        [
+          "Conor",
+          "Bell"
+        ],
+        [
+          "Jeff S.",
+          "Healey"
+        ],
+        [
+          "Hooman",
+          "Kamel"
+        ],
+        [
+          "Anthonie W.A.",
+          "Lensing"
+        ],
+        [
+          "William F.",
+          "McIntyre"
+        ],
+        [
+          "Ashkan",
+          "Shoamanesh"
+        ],
+        [
+          "John W.",
+          "Eikelboom"
+        ]
+      ],
+      "journal": "Thrombosis Research",
+      "year": "2026",
+      "abstract": "BACKGROUND: Clinical trials may inadvertently attenuate estimates of treatment-specific risks by using intention-to-treat (ITT) analyses. The impact of using ITT versus on-treatment data on pooled bleeding estimates comparing direct oral anticoagulants (DOACs) with aspirin is uncertain. METHODS: This study is a follow-up analysis of a previously published meta-analysis of randomized trials comparing DOACs with aspirin. Using the same set of trials, we performed parallel random-effects meta-analyses using ITT and on-treatment data. Outcomes were major bleeding and intracranial hemorrhage. We descriptively compared pooled risk ratios (RRs) and estimated absolute risk differences (ARDs). RESULTS: Eight trials were included. The proportion of patients with major bleeding was lower in on-treatment (DOAC, 2.0% vs. aspirin, 1.2%) than in ITT analyses (DOAC, 2.5% vs. aspirin, 1.8%). For major bleeding, pooled RR point estimates were higher using on-treatment versus ITT analyses (RR 1.51, 95% CI 1.07-2.12 vs. RR 1.32, 95% CI 0.97-1.79), though estimated ARDs were similar (+6 vs. +6 per 1000 patients). For intracranial hemorrhage, pooled RRs (RR 1.13, 95% CI 0.62-2.07 vs. RR 1.06, 95% CI 0.63-1.80) and estimated ARDs (+1 vs. 0 per 1000 patients) were similar between the on-treatment and ITT analyses. CONCLUSION: In our meta-analyses comparing DOACs with aspirin, relative estimates of major bleeding varied according to analytic approach, with numerically higher RR point estimates with on-treatment over ITT analyses. Physicians should be aware that the choice of analytic approach may influence relative safety estimates, and trials should systematically publish data pertaining to changes in treatment.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "NAA10"
+    },
+    {
       "pmid": "42634332",
       "doi": "10.2174/0109298673436432260728094713",
       "zotero_key": "KBS8K5VM",
@@ -7157,6 +7262,36 @@
       "subcollection": "Knobloch syndrome"
     },
     {
+      "pmid": "41067484",
+      "doi": "10.1016/j.ajo.2025.09.047",
+      "zotero_key": "F83KR3E4",
+      "title": "Collision of Retinitis Pigmentosa and Von-Hippel Lindau Disease",
+      "authors": [
+        [
+          "Xiaonan",
+          "Zhuang"
+        ],
+        [
+          "Gezhi",
+          "Xu"
+        ],
+        [
+          "Fengjuan",
+          "Gao"
+        ]
+      ],
+      "journal": "American Journal of Ophthalmology",
+      "year": "2025",
+      "abstract": "",
+      "cited_by_count": 1,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "CNGA1"
+    },
+    {
       "pmid": "42474922",
       "doi": "10.1007/s10266-026-01501-5",
       "zotero_key": "HHAUDCF8",
@@ -7397,52 +7532,6 @@
       ],
       "category": "6 - Genes",
       "subcollection": "SAG"
-    },
-    {
-      "pmid": "",
-      "doi": "10.3928/23258160-20200129-03",
-      "zotero_key": "6NVTQ6G5",
-      "title": "Comparison of Widefield Imaging Between Confocal Laser Scanning Ophthalmoscopy and Broad Line Fundus Imaging in Routine Clinical Practice.",
-      "authors": [
-        [
-          "TF",
-          "Conti"
-        ],
-        [
-          "M",
-          "Ohlhausen"
-        ],
-        [
-          "GL",
-          "Hom"
-        ],
-        [
-          "KE",
-          "Talcott"
-        ],
-        [
-          "C",
-          "Golshani"
-        ],
-        [
-          "N",
-          "Choudhry"
-        ],
-        [
-          "RP",
-          "Singh"
-        ]
-      ],
-      "journal": "Ophthalmic surgery, lasers & imaging retina",
-      "year": "2020",
-      "abstract": "",
-      "cited_by_count": 4,
-      "centrality": 0,
-      "source_tags": [
-        "source:deep-search"
-      ],
-      "category": "4 - Examinations",
-      "subcollection": "Posterior segment examination"
     },
     {
       "pmid": "",
@@ -8395,76 +8484,6 @@
     },
     {
       "pmid": "",
-      "doi": "10.1167/iovs.66.9.22",
-      "zotero_key": "BPDWHGK8",
-      "title": "Decoding the Cornea-Glaucoma Association: Evidence From Mendelian Randomization.",
-      "authors": [
-        [
-          "VA",
-          "de Vries"
-        ],
-        [
-          "A",
-          "Szabo"
-        ],
-        [
-          "JE",
-          "Vergroesen"
-        ],
-        [
-          "S",
-          "Liu"
-        ],
-        [
-          "KA",
-          "van Garderen"
-        ],
-        [
-          "K",
-          "Muthusamy"
-        ],
-        [
-          "P",
-          "Liskova"
-        ],
-        [
-          "L",
-          "Dudakova"
-        ],
-        [
-          "AP",
-          "Khawaja"
-        ],
-        [
-          "SJ",
-          "Tuft"
-        ],
-        [
-          "CCW",
-          "Klaver"
-        ],
-        [
-          "AE",
-          "Davidson"
-        ],
-        [
-          "WD",
-          "Ramdas"
-        ]
-      ],
-      "journal": "Investigative ophthalmology & visual science",
-      "year": "2025",
-      "abstract": "",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [
-        "source:deep-search"
-      ],
-      "category": "5 - Pathologies",
-      "subcollection": "Corneal dystrophy, Fuchs endothelial"
-    },
-    {
-      "pmid": "",
       "doi": "10.1002/cne.1146",
       "zotero_key": "7UVHGZQF",
       "title": "Demonstration of a rhodopsin-retinochrome system in the stalk eye of a marine gastropod, Onchidium, by immunohistochemistry.",
@@ -8702,32 +8721,6 @@
       ],
       "category": "6 - Genes",
       "subcollection": "NAA10"
-    },
-    {
-      "pmid": "",
-      "doi": "10.1152/jn.1986.55.5.896",
-      "zotero_key": "JEZFK267",
-      "title": "Disparity-induced and blur-induced convergence eye movement and accommodation in the monkey.",
-      "authors": [
-        [
-          "BG",
-          "Cumming"
-        ],
-        [
-          "SJ",
-          "Judge"
-        ]
-      ],
-      "journal": "Journal of neurophysiology",
-      "year": "1986",
-      "abstract": "",
-      "cited_by_count": 92,
-      "centrality": 0,
-      "source_tags": [
-        "source:deep-search"
-      ],
-      "category": "3 - Physiology",
-      "subcollection": "Mouvements oculaires"
     },
     {
       "pmid": "",
@@ -12223,76 +12216,6 @@
       "subcollection": "DCN"
     },
     {
-      "pmid": "40697538",
-      "doi": "10.3389/fgene.2025.1511796",
-      "zotero_key": "SX95MGD2",
-      "title": "Identification of variants in SWI/SNF complex genes associated with neurodevelopmental disorders",
-      "authors": [
-        [
-          "Chen",
-          "Liang"
-        ],
-        [
-          "Haihong",
-          "Shi"
-        ],
-        [
-          "Yanjuan",
-          "Chen"
-        ],
-        [
-          "Xia",
-          "Wang"
-        ],
-        [
-          "Jie‐Yuan",
-          "Jin"
-        ],
-        [
-          "Liqun",
-          "Su"
-        ],
-        [
-          "Lijun",
-          "Tang"
-        ],
-        [
-          "Huihong",
-          "Li"
-        ],
-        [
-          "Huihong",
-          "Li"
-        ],
-        [
-          "Fei",
-          "Ling"
-        ],
-        [
-          "Haoxian",
-          "Li"
-        ],
-        [
-          "Haoxian",
-          "Li"
-        ],
-        [
-          "Yanghui",
-          "Zhang"
-        ]
-      ],
-      "journal": "Frontiers in Genetics",
-      "year": "2025",
-      "abstract": "Introduction Neurodevelopmental disorder (NDDs) such as intellectual disability, developmental delay encompasses a diverse group of conditions caused by the disruptions in the central nervous system (CNS) during development. Variants in the SWItch/Sucrose non-fermentable (SWI/SNF) complex genes are significant contributors to NDDs. ARID2, ARID1B, and SMARCC2 are important subunits of the SWI/SNF complex, and their variants can also result in Coffin-Siris syndrome (CSS), a type of NDDs characterized by CNS disorders, global developmental delay, visual/hearing impairment, distinct facial features, and congenital heart disease (CHD). Methods Three NDDs families were recruited, and whole-exome sequencing and Sanger sequencing were used to detected their causative variant. Results We described their symptoms and identified three variants of SWI/SNF complex genes unreported in disease cohorts, including a deletion variant of ARID2 (NM_152641: c.2901delC, p.Asn967LysfsX2), an insertion variant of ARID1B (NM_001374828: c.6532_6533insT, p.Trp2178LeufsX34), and a missense variant of SMARCC2 (NM_003075: c.2920C&amp;gt;G, p.Pro974Ala). Additionally, we compiled known variants in ARID2 , ARID1B , and SMARCC2 associated with CSS/NDDs. Conclusion We reported three SWI/SNF variants in three NDDs families. Our identification broadened the variant spectrum of SWI/SNF genes and contributed to the genetic counseling and molecular diagnosis of NDDs.",
-      "cited_by_count": 3,
-      "centrality": 0,
-      "source_tags": [
-        "source:search"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "ARID1B"
-    },
-    {
       "pmid": "40712134",
       "doi": "10.1097/icb.0000000000001790",
       "zotero_key": "3GEJDB2Z",
@@ -14689,40 +14612,6 @@
       "subcollection": "KRT12"
     },
     {
-      "pmid": "42150613",
-      "doi": "10.1016/j.jcjo.2026.04.026",
-      "zotero_key": "96QJTHH4",
-      "title": "Molecular diagnostic yield and barriers in inherited retinal diseases: a retrospective cohort study.",
-      "authors": [
-        [
-          "Angel",
-          "Gao"
-        ],
-        [
-          "Yi",
-          "Zhai"
-        ],
-        [
-          "Rita",
-          "Kodida"
-        ],
-        [
-          "Brian G.",
-          "Ballios"
-        ]
-      ],
-      "journal": "PubMed",
-      "year": "2026",
-      "abstract": "OBJECTIVE: To evaluate the diagnostic yield of panel-based genetic testing for inherited retinal diseases (IRDs) and identify barriers to molecular resolution. DESIGN: Retrospective cohort. PARTICIPANTS: A total of 404 patients with clinically confirmed IRDs who were evaluated at the Adult Inherited Retinal Dystrophy Service, Ontario, Canada (October 2021-September 2024). METHODS: Patients underwent targeted massive parallel sequencing panel testing. Diagnostic yield was calculated, and unresolved cases were reviewed. Associations between yield, phenotype, ethnicity, and sex were assessed using χ² analysis. RESULTS: Of 685 referrals, 570 had confirmed IRDs. After we excluded 140 pending results and 26 patients who declined testing, 404 patients were analyzed. At referral, 94 patients (23.2%) had a previous molecular diagnosis, and 138 (34.0%) were diagnosed through clinic-initiated testing, giving an overall yield of 57.4%. Yield varied significantly by phenotype (χ², P = 1.4 × 10⁻⁶), from 94.4% in vitelliform macular dystrophies to 25.0% in vitreoretinopathies, with no sex association (P = 1.0). Disease-causing variants were identified in 83 IRD-associated genes, most frequently ABCA4, USH2A, and BEST1. Of 172 unresolved cases, 62 (15.3%) had negative panels, and 110 (27.2%) were inconclusive, including 30 with unphased pathogenic variants in recessive genes and 10 with high-suspicion variants of uncertain significance. Key barriers included limited family availability for phasing, restricted access to functional assays, and lack of public coverage for whole-exome or whole-genome sequencing. CONCLUSIONS: Massive parallel sequencing-based panel testing achieved a 57% diagnostic yield in this IRD population. Success was strongly phenotype-dependent with substantial heterogeneity. Whole-exome sequencing, whole-genome sequencing, family segregation, and functional genomics could improve diagnostic outcomes and management.",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [
-        "source:recent"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "USH2A"
-    },
-    {
       "pmid": "42044428",
       "doi": "10.5152/turkarchpediatr.2025.25326",
       "zotero_key": "BX8PQJK2",
@@ -15343,40 +15232,6 @@
       "subcollection": "COL2A1"
     },
     {
-      "pmid": "",
-      "doi": "10.1101/gad.3.12a.1834",
-      "zotero_key": "T25RUTVK",
-      "title": "Neuronal development in the Drosophila compound eye: rap gene function is required in photoreceptor cell R8 for ommatidial pattern formation.",
-      "authors": [
-        [
-          "J",
-          "Karpilow"
-        ],
-        [
-          "A",
-          "Kolodkin"
-        ],
-        [
-          "T",
-          "Bork"
-        ],
-        [
-          "T",
-          "Venkatesh"
-        ]
-      ],
-      "journal": "Genes & development",
-      "year": "1989",
-      "abstract": "",
-      "cited_by_count": 33,
-      "centrality": 0,
-      "source_tags": [
-        "source:deep-search"
-      ],
-      "category": "1 - Anatomy",
-      "subcollection": "Comparative Anatomy"
-    },
-    {
       "pmid": "42494826",
       "doi": "10.1016/j.bpsgos.2026.100750",
       "zotero_key": "32VQJDQ7",
@@ -15699,68 +15554,6 @@
       ],
       "category": "",
       "subcollection": ""
-    },
-    {
-      "pmid": "41751772",
-      "doi": "10.3390/ijms27041636",
-      "zotero_key": "GQHWNXU4",
-      "title": "Nonsense Mutation in USH2A Exon-13 Activates the Innate Immune Response in Müller Glial Cells",
-      "authors": [
-        [
-          "Rossella",
-          "Valenzano"
-        ],
-        [
-          "Xuefei",
-          "Lu"
-        ],
-        [
-          "Andrew",
-          "McDonald"
-        ],
-        [
-          "Ioannis",
-          "Moustakas"
-        ],
-        [
-          "Roberta",
-          "Menafra"
-        ],
-        [
-          "Aat A.",
-          "Mulder"
-        ],
-        [
-          "Roman I.",
-          "Koning"
-        ],
-        [
-          "Susan L.",
-          "Kloet"
-        ],
-        [
-          "Jun",
-          "Yang"
-        ],
-        [
-          "Hailiang",
-          "Mei"
-        ],
-        [
-          "Jan",
-          "Wijnholds"
-        ]
-      ],
-      "journal": "International Journal of Molecular Sciences",
-      "year": "2026",
-      "abstract": "Pathological <i>USH2A</i> mutations cause Usher syndrome type II, characterized by progressive retinitis pigmentosa and hearing and balance impairment. This study aims to investigate the cellular mechanisms underlying <i>USH2A</i>-related retinal degeneration using human induced pluripotent stem cell (hiPSC)-derived retinal organoids. The introduction of a homozygous nonsense mutation in the <i>USH2A</i> hotspot exon-13 resulted in normal photoreceptor development but loss of ciliary localization of usherin long form B and its interacting proteins, ADGRV1 and whirlin. Notably, single-cell RNA sequencing revealed unexpected significant transcriptional changes in Müller glial cells (MGCs), suggestive of disruptions in the translation, innate immune response, and endolysosomal system. These findings suggest that, while photoreceptor cells are mildly affected by the exon-13 <i>USH2A</i> mutation, MGCs exhibit major transcriptional changes, potentially contributing to the disease progression and therefore shedding light on potential alternative therapeutic targets.",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [
-        "source:search"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "USH2A"
     },
     {
       "pmid": "42763576",
@@ -21262,6 +21055,60 @@
       "subcollection": "RBP3"
     },
     {
+      "pmid": "43121216",
+      "doi": "10.1093/brain/awag420",
+      "zotero_key": "BGB9KNF8",
+      "title": "Targeting neuronal RIPK3 delays retinal pathology in a preclinical model of dominant optic atrophy",
+      "authors": [
+        [
+          "Concepción",
+          "Panadero-Medianero"
+        ],
+        [
+          "Alexandra T",
+          "Iribarren"
+        ],
+        [
+          "Javiera P",
+          "Oporto"
+        ],
+        [
+          "Fredy",
+          "Monsalve"
+        ],
+        [
+          "Iván",
+          "Avendaño-Orellana"
+        ],
+        [
+          "Sofía",
+          "Jiménez-LeFort"
+        ],
+        [
+          "Rodrigo",
+          "Leiva-Penaloza"
+        ],
+        [
+          "Andrea C. Poblete",
+          "Goycoolea"
+        ],
+        [
+          "Macarena S.",
+          "Arrázola"
+        ]
+      ],
+      "journal": "Brain",
+      "year": "2026",
+      "abstract": "Dominant optic atrophy is the most common inherited optic neuropathy and results from haploinsufficiency of the mitochondrial fusion protein OPA1, leading to progressive vision loss. Although retinal ganglion cell degeneration defines the disease, growing evidence indicates that optic nerve axonal degeneration occurs early and may drive visual decline. However, the molecular mechanisms underlying this axonal vulnerability remain poorly understood, and no effective treatments are currently available. Using a preclinical mouse model carrying the Opa1delTTAG mutation, we performed a comprehensive structural and functional analysis of retinal and optic nerve pathology. We included 132 male and female mice aged nine to twelve months. We assessed retinal ganglion cell survival, axonal integrity, and visual acuity using immunofluorescence, quantitative morphometric analyses, and optokinetic response testing. We evaluated RIPK3-dependent signaling activation in retinal and optic nerve tissue, as well as in retinal explants. To test therapeutic relevance, we downregulated neuronal Ripk3 expression using adeno-associated viral vectors delivering Ripk3-targeting short hairpin RNA, both ex vivo and via intravitreal injection in vivo. Opa1 haploinsufficiency resulted in progressive axonal degeneration in the retinal nerve fiber layer, which correlated more strongly with visual acuity decline than retinal ganglion cell loss. This axonopathy was associated with increased RIPK3 phosphorylation and enhanced interaction with the mitochondrial phosphatase PGAM5. In retinal explants, RIPK3 activation occurred early during axonal degeneration. Moreover, genetic silencing of Ripk3 preserved axonal integrity, delayed retinal ganglion cell loss, and significantly improved visual function, restoring visual acuity to levels comparable to wild-type controls. These findings position RIPK3-dependent signaling as a significant contributor to RGC degeneration, axonal vulnerability, and disease progression in Dominant Optic Atrophy, underscoring its relevance as a mechanistic pathway with therapeutic potential. In this context, our data show that neuronal suppression of Ripk3 is sufficient to preserve optic nerve integrity and visual function, highlighting Ripk3 targeting as a promising, mechanistically grounded therapeutic strategy for Dominant Optic Atrophy.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "5 - Pathologies",
+      "subcollection": "Retinal dystrophies"
+    },
+    {
       "pmid": "42965555",
       "doi": "10.1016/j.ophtha.2026.10.005",
       "zotero_key": "AI82WA5A",
@@ -22318,46 +22165,6 @@
       ],
       "category": "",
       "subcollection": ""
-    },
-    {
-      "pmid": "",
-      "doi": "10.1159/000535545",
-      "zotero_key": "P72682DM",
-      "title": "The p.C759F Variant in <i>USH2A</i> Is a Pathogenic Mutation: Systematic Literature Review and Meta-Analysis of 667 Genotypes",
-      "authors": [
-        [
-          "Ji Hoon",
-          "Han"
-        ],
-        [
-          "Francesca",
-          "Cancellieri"
-        ],
-        [
-          "Irene",
-          "Perea-Romero"
-        ],
-        [
-          "Carmen",
-          "Ayuso"
-        ],
-        [
-          "Mathieu",
-          "Quinodoz"
-        ],
-        [
-          "Carlo",
-          "Rivolta"
-        ]
-      ],
-      "journal": "Ophthalmic Research",
-      "year": "2024",
-      "abstract": "Background: Although the p.C759F (c.2276G>T, p.Cys759Phe) variant in the USH2A gene has been identiﬁed in association with retinal degeneration by several authors, its pathogenicity has been questioned once by the publication of two unaffected homozygotes from a single family.\nObjectives: The objective of the study was to ascertain the role of p.C759F in hereditary retinal disease. Methods: We examined 87 research articles reporting on patients carrying this variant and then used this information as primary data for a series of meta-analytical tests. Results: Independent statistical analyses showed that p.C759F (i) is highly enriched in patients with respect to healthy individuals, (ii) represents a clear-cut recessive allele causing disease when it is in trans with other mutations, (iii) is pathogenic in homozygotes.\nConclusions: Our results conﬁrm that p.C759F is a bona ﬁde mutation, leading to retinal blindness according to a recessive pattern of inheritance. © 2023 The Author(s).",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [],
-      "category": "6 - Genes",
-      "subcollection": "USH2A"
     },
     {
       "pmid": "",
