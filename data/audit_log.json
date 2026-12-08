@@ -237486,5 +237486,1625 @@
    "screener": "haiku",
    "adjudicator": "sonnet"
   }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:43125326",
+  "key": "82VCRKJV",
+  "gene_or_topic": "RNU2-2",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:43132430",
+  "key": "7NRS977X",
+  "gene_or_topic": "RNU2-2",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fp",
+  "action": "trash",
+  "id": "pmid:43142354",
+  "key": "RU9REVH3",
+  "gene_or_topic": "RNU2-2",
+  "screener_verdict": "off_topic",
+  "adjudicator_verdict": "off_topic",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:42213783",
+  "pmid": "42213783",
+  "gene_or_topic": "ALDH1A3, RARB",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12429739",
+  "pmid": "12429739",
+  "gene_or_topic": "ADAMTSL4, FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7762551",
+  "pmid": "7762551",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:29357934",
+  "pmid": "29357934",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8733052",
+  "pmid": "8733052",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9254848",
+  "pmid": "9254848",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8504310",
+  "pmid": "8504310",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9150726",
+  "pmid": "9150726",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:14586646",
+  "pmid": "14586646",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12785107",
+  "pmid": "12785107",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9267468",
+  "pmid": "9267468",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10686104",
+  "pmid": "10686104",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:22438950",
+  "pmid": "22438950",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:29453284",
+  "pmid": "29453284",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19446531",
+  "pmid": "19446531",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10442675",
+  "pmid": "10442675",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9416002",
+  "pmid": "9416002",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9383409",
+  "pmid": "9383409",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16905551",
+  "pmid": "16905551",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:11829507",
+  "pmid": "11829507",
+  "gene_or_topic": "FBN1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9233984",
+  "pmid": "9233984",
+  "gene_or_topic": "PDE6A",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9203218",
+  "pmid": "9203218",
+  "gene_or_topic": "FREM2",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:12210578",
+  "pmid": "12210578",
+  "gene_or_topic": "FREM2",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:14755415",
+  "pmid": "14755415",
+  "gene_or_topic": "FREM2",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:3025877",
+  "pmid": "3025877",
+  "gene_or_topic": "CRYBA1, CRYGB",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:38272861",
+  "pmid": "38272861",
+  "gene_or_topic": "COL18A1, YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:38713948",
+  "pmid": "38713948",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:37191840",
+  "pmid": "37191840",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:41024157",
+  "pmid": "41024157",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:40058941",
+  "pmid": "40058941",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:28384715",
+  "pmid": "28384715",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:41343191",
+  "pmid": "41343191",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:39046354",
+  "pmid": "39046354",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:41403814",
+  "pmid": "41403814",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:30094836",
+  "pmid": "30094836",
+  "gene_or_topic": "YAP1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6568975",
+  "pmid": "6568975",
+  "gene_or_topic": "CRYGB",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:20702824",
+  "pmid": "20702824",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:22205831",
+  "pmid": "22205831",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:22125400",
+  "pmid": "22125400",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8282030",
+  "pmid": "8282030",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7698264",
+  "pmid": "7698264",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:201724",
+  "pmid": "201724",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:165667",
+  "pmid": "165667",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4852999",
+  "pmid": "4852999",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6703009",
+  "pmid": "6703009",
+  "gene_or_topic": "Accommodation",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:200847",
+  "pmid": "200847",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:24271845",
+  "pmid": "24271845",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:416359",
+  "pmid": "416359",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4818491",
+  "pmid": "4818491",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:413050",
+  "pmid": "413050",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7182468",
+  "pmid": "7182468",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8484411",
+  "pmid": "8484411",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9288098",
+  "pmid": "9288098",
+  "gene_or_topic": "GDF6",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9288091",
+  "pmid": "9288091",
+  "gene_or_topic": "GDF6",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9885252",
+  "pmid": "9885252",
+  "gene_or_topic": "GDF6",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9560073",
+  "pmid": "9560073",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:20302861",
+  "pmid": "20302861",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4542882",
+  "pmid": "4542882",
+  "gene_or_topic": "RPE65, Visual physiology, Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16076961",
+  "pmid": "16076961",
+  "gene_or_topic": "Developmental genetics, RAX",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4758547",
+  "pmid": "4758547",
+  "gene_or_topic": "Specialized functional testing",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9096744",
+  "pmid": "9096744",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:3185913",
+  "pmid": "3185913",
+  "gene_or_topic": "Specialized functional testing",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10359343",
+  "pmid": "10359343",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:4449054",
+  "pmid": "4449054",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7310702",
+  "pmid": "7310702",
+  "gene_or_topic": "Ocular motility",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:1114328",
+  "pmid": "1114328",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:820506",
+  "pmid": "820506",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8675417",
+  "pmid": "8675417",
+  "gene_or_topic": "Intraocular pressure",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6764462",
+  "pmid": "6764462",
+  "gene_or_topic": "Ocular motility",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10102290",
+  "pmid": "10102290",
+  "gene_or_topic": "Intraocular pressure",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:687205",
+  "pmid": "687205",
+  "gene_or_topic": "Visual function",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9286279",
+  "pmid": "9286279",
+  "gene_or_topic": "Intraocular pressure",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:7821375",
+  "pmid": "7821375",
+  "gene_or_topic": "Intraocular pressure",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6969184",
+  "pmid": "6969184",
+  "gene_or_topic": "Ocular motility",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:5063232",
+  "pmid": "5063232",
+  "gene_or_topic": "Ocular motility",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:6479610",
+  "pmid": "6479610",
+  "gene_or_topic": "Ocular motility",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17975799",
+  "pmid": "17975799",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18484314",
+  "pmid": "18484314",
+  "gene_or_topic": "COL18A1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:35985662",
+  "pmid": "35985662",
+  "gene_or_topic": "KRT12, PIKFYVE",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:2194224",
+  "pmid": "2194224",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:21149782",
+  "pmid": "21149782",
+  "gene_or_topic": "Visual function",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:1901231",
+  "pmid": "1901231",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17081861",
+  "pmid": "17081861",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:73223",
+  "pmid": "73223",
+  "gene_or_topic": "Inner coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:25909003",
+  "pmid": "25909003",
+  "gene_or_topic": "Emerging technologies",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:3980779",
+  "pmid": "3980779",
+  "gene_or_topic": "Inner coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17307254",
+  "pmid": "17307254",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:18054648",
+  "pmid": "18054648",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:15069445",
+  "pmid": "15069445",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9191593",
+  "pmid": "9191593",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:17065487",
+  "pmid": "17065487",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:11944848",
+  "pmid": "11944848",
+  "gene_or_topic": "Emerging technologies",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16025455",
+  "pmid": "16025455",
+  "gene_or_topic": "Inner coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:3836030",
+  "pmid": "3836030",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:8895121",
+  "pmid": "8895121",
+  "gene_or_topic": "Outer coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16004050",
+  "pmid": "16004050",
+  "gene_or_topic": "Emerging technologies",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19488352",
+  "pmid": "19488352",
+  "gene_or_topic": "Emerging technologies",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:16396019",
+  "pmid": "16396019",
+  "gene_or_topic": "Emerging technologies",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:10590011",
+  "pmid": "10590011",
+  "gene_or_topic": "Outer coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:963228",
+  "pmid": "963228",
+  "gene_or_topic": "Visual physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:1399411",
+  "pmid": "1399411",
+  "gene_or_topic": "Anterior segment examination",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:14203333",
+  "pmid": "14203333",
+  "gene_or_topic": "Middle coat",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:19353399",
+  "pmid": "19353399",
+  "gene_or_topic": "Visual function",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:2837653",
+  "pmid": "2837653",
+  "gene_or_topic": "ACTG1",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
+ },
+ {
+  "ts": "2026-12-08T03:30:26Z",
+  "direction": "fn",
+  "action": "rescue",
+  "id": "pmid:9330854",
+  "pmid": "9330854",
+  "gene_or_topic": "Ocular vascular physiology",
+  "screener_verdict": "relevant",
+  "adjudicator_verdict": "relevant",
+  "applied": true,
+  "models": {
+   "screener": "haiku",
+   "adjudicator": "sonnet"
+  }
  }
 ]
