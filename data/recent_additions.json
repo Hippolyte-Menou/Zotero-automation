@@ -1,6 +1,626 @@
 {
- "generated_at": "2026-12-08T19:29:43Z",
+ "generated_at": "2026-12-09T21:51:31Z",
  "additions": [
+  {
+   "pmid": "21148184",
+   "doi": "10.1242/dev.051037",
+   "title": "Vax2 regulates retinoic acid distribution and cone opsin expression in the vertebrate eye",
+   "year": "2010",
+   "subcollection": "ALDH1A3",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:15:51Z"
+  },
+  {
+   "pmid": "43149770",
+   "doi": "10.1007/s00417-026-07651-0",
+   "title": "Clinical characteristics and functional associations of clinically diagnosed vitelliform macular dystrophy in an Indian cohort",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-09T20:23:04Z"
+  },
+  {
+   "pmid": "43151322",
+   "doi": "10.3389/fmed.2026.1980994",
+   "title": "Aqueous humor cytokines in silicone oil tamponade eyes: association with proliferative vitreoretinopathy",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-09T20:23:04Z"
+  },
+  {
+   "pmid": "30498267",
+   "doi": "10.1038/s41433-018-0277-y",
+   "title": "Unique presentation of congenital cataract concurrent with microcornea, microphthalmia plus posterior capsule defect in monozygotic twins caused by a novel GJA8 mutation",
+   "year": "2018",
+   "subcollection": "GJA3",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:36:54Z"
+  },
+  {
+   "pmid": "35726576",
+   "doi": "10.1080/13816810.2022.2089363",
+   "title": "Identification of novel cis-mutations in the GJA8 gene in a 3-generation Iranian family with autosomal dominant congenital nuclear cataract",
+   "year": "2022",
+   "subcollection": "GJA8",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:37:22Z"
+  },
+  {
+   "pmid": "35951714",
+   "doi": "10.3928/23258160-20220713-03",
+   "title": "Macular Findings in Carriers of Ocular Albinism With a Novel GPR143 Mutation",
+   "year": "2022",
+   "subcollection": "GPR143",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:38:21Z"
+  },
+  {
+   "pmid": "35704304",
+   "doi": "10.1167/iovs.63.6.15",
+   "title": "Axial Length Distributions in Patients With Genetically Confirmed Inherited Retinal Diseases",
+   "year": "2022",
+   "subcollection": "GPR143",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:38:21Z"
+  },
+  {
+   "pmid": "39244263",
+   "doi": "10.1016/s0140-6736(24)01853-1",
+   "title": "Gene therapy in the early stages of retinal degeneration",
+   "year": "2024",
+   "subcollection": "GUCA1A",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:40:16Z"
+  },
+  {
+   "pmid": "33487232",
+   "doi": "10.1016/j.jpeds.2020.08.075",
+   "title": "50 Years Ago in T J P",
+   "year": "2021",
+   "subcollection": "GZF1",
+   "category": "6 - Genes",
+   "source": "source:search",
+   "uploaded_at": "2026-12-09T20:41:06Z"
+  },
+  {
+   "pmid": "18027901",
+   "doi": "10.1002/path.2256",
+   "title": "Down‐regulation of Pax6 is associated with abnormal differentiation of corneal epithelial cells in severe ocular surface diseases",
+   "year": "2007",
+   "subcollection": "KRT12",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:48:19Z"
+  },
+  {
+   "pmid": "40257786",
+   "doi": "10.1167/iovs.66.4.55",
+   "title": "Expression Distribution of Keratins in Normal and Pathological Corneas and the Regulatory Role of Krt17 on Limbal Stem Cells",
+   "year": "2025",
+   "subcollection": "KRT12",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:48:19Z"
+  },
+  {
+   "pmid": "8473120",
+   "doi": "",
+   "title": "In vitro growth and differentiation of rabbit bulbar, fornix, and palpebral conjunctival epithelia. Implications on conjunctival epithelial transdifferentiation and stem cells.",
+   "year": "1993",
+   "subcollection": "KRT12",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:48:19Z"
+  },
+  {
+   "pmid": "23048173",
+   "doi": "10.1093/ndt/gfs462",
+   "title": "Renal phenotypic investigations of megalin-deficient patients: novel insights into tubular proteinuria and albumin filtration*",
+   "year": "2012",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "7937880",
+   "doi": "10.1073/pnas.91.21.9725",
+   "title": "Complete cloning and sequencing of rat gp330/\"megalin,\" a distinctive member of the low density lipoprotein receptor gene family.",
+   "year": "1994",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "7510321",
+   "doi": "10.1177/42.4.7510321",
+   "title": "Organ distribution in rats of two members of the low-density lipoprotein receptor gene family, gp330 and LRP/alpha 2MR, and the receptor-associated protein (RAP).",
+   "year": "1994",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "9071320",
+   "doi": "10.1177/002215549704500306",
+   "title": "Tissue Distribution of Human gp330/Megalin, a Putative Ca 2+ -sensing Protein",
+   "year": "1997",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "35833708",
+   "doi": "10.1242/dev.200633",
+   "title": "Postnatal eye size in mice is controlled by SREBP2-mediated transcriptional repression of Lrp2 and Bmp2",
+   "year": "2022",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "28366874",
+   "doi": "10.1016/j.bbadis.2017.03.022",
+   "title": "Impaired vitreous composition and retinal pigment epithelium function in the FoxG1::LRP2 myopic mice",
+   "year": "2017",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "36764939",
+   "doi": "10.1007/s00441-023-03757-7",
+   "title": "LRP2 contributes to planar cell polarity-dependent coordination of motile cilia function",
+   "year": "2023",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "18553518",
+   "doi": "10.1002/ajmg.a.32381",
+   "title": "Donnai–Barrow syndrome (DBS/FOAR) in a child with a homozygous LRP2 mutation due to complete chromosome 2 paternal isodisomy",
+   "year": "2008",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "33225275",
+   "doi": "10.1093/braincomms/fcaa135",
+   "title": "Neuronal megalin mediates synaptic plasticity—a novel mechanism underlying intellectual disabilities in megalin gene pathologies",
+   "year": "2020",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "16638803",
+   "doi": "10.1242/jcs.02954",
+   "title": "Elucidation of megalin/LRP2-dependent endocytic transport processes in the larval zebrafish pronephros",
+   "year": "2006",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "25682901",
+   "doi": "10.1016/j.ejmg.2014.12.008",
+   "title": "Variable expression pattern in Donnai-Barrow syndrome: Report of two novel LRP2 mutations and review of the literature",
+   "year": "2015",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "34872573",
+   "doi": "10.1186/s12967-021-03155-z",
+   "title": "Expanding the phenotypic spectrum of mutations in LRP2: a novel candidate gene of non-syndromic familial comitant strabismus",
+   "year": "2021",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "6337231",
+   "doi": "10.1084/jem.157.2.667",
+   "title": "Immunocytochemical localization of the Heymann nephritis antigen (GP330) in glomerular epithelial cells of normal Lewis rats",
+   "year": "1983",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "1464627",
+   "doi": "10.1016/s0021-9258(18)35732-6",
+   "title": "Low density lipoprotein receptor-related protein and gp330 bind similar ligands, including plasminogen activator-inhibitor complexes and lactoferrin, an inhibitor of chylomicron remnant clearance.",
+   "year": "1992",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "8706697",
+   "doi": "10.1111/j.1432-1033.1996.0132u.x",
+   "title": "Cloning and Sequencing of Human gp330, a Ca2+‐Binding Receptor with Potential Intracellular Signaling Properties",
+   "year": "1996",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "31740596",
+   "doi": "10.1073/pnas.1909573116",
+   "title": "Galnt11 regulates kidney function by glycosylating the endocytosis receptor megalin to modulate ligand binding",
+   "year": "2019",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "34747197",
+   "doi": "10.1152/ajprenal.00259.2021",
+   "title": "Cubilin-, megalin-, and Dab2-dependent transcription revealed by CRISPR/Cas9 knockout in kidney proximal tubule cells",
+   "year": "2021",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "30485812",
+   "doi": "10.1016/j.celrep.2018.11.003",
+   "title": "Single-Cell Transcriptomics Characterizes Cell Types in the Subventricular Zone and Uncovers Molecular Defects Impairing Adult Neurogenesis",
+   "year": "2018",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "22962313",
+   "doi": "10.1093/hmg/dds369",
+   "title": "Integration of genome-wide association studies with biological knowledge identifies six novel genes related to kidney function",
+   "year": "2012",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "30613383",
+   "doi": "10.12688/f1000research.16190.1",
+   "title": "Positive and negative regulation of Shh signalling in vertebrate retinal development",
+   "year": "2018",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "35979861",
+   "doi": "10.1242/jcs.260339",
+   "title": "Assessment of endocytic traffic and Ocrl function in the developing zebrafish neuroepithelium",
+   "year": "2022",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "29532936",
+   "doi": "10.1111/cge.13242",
+   "title": "Hypercalciuria and nephrolithiasis: Expanding the renal phenotype of Donnai‐Barrow syndrome",
+   "year": "2018",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "42597366",
+   "doi": "10.3389/fncel.2026.1856140",
+   "title": "Selective retinal neuron loss and impaired neurovascular support underlie myopic retinopathy in RPE-specific Lrp2-deficient mice",
+   "year": "2026",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "6752952",
+   "doi": "10.1073/pnas.79.18.5557",
+   "title": "The pathogenic antigen of Heymann nephritis is a membrane glycoprotein of the renal proximal tubule brush border.",
+   "year": "1982",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "21311715",
+   "doi": "10.1371/journal.pone.0016794",
+   "title": "Megalin/LRP2 Expression Is Induced by Peroxisome Proliferator-Activated Receptor -Alpha and -Gamma: Implications for PPARs' Roles in Renal Function",
+   "year": "2011",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "2786251",
+   "doi": "10.1126/science.2786251",
+   "title": "Autoimmune Target in Heymann Nephritis Is a Glycoprotein with Homology to the LDL Receptor",
+   "year": "1989",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "42789040",
+   "doi": "10.1111/jdi.70454",
+   "title": "Linagliptin increases the expression of LRP2 independent of Nrf2 in streptozotocin‐induced diabetic mice",
+   "year": "2026",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "22578327",
+   "doi": "10.1016/j.ajhg.2012.04.010",
+   "title": "Scan-Statistic Approach Identifies Clusters of Rare Disease Variants in LRP2, a Gene Linked and Associated with Autism Spectrum Disorders, in Three Datasets",
+   "year": "2012",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "34704885",
+   "doi": "10.1080/13816810.2021.1992787",
+   "title": "Ectopic vortex veins and varices in Donnai Barrow syndrome",
+   "year": "2021",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "7656901",
+   "doi": "",
+   "title": "Segmental distribution of the endocytosis receptor gp330 in renal proximal tubules.",
+   "year": "1995",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "42984809",
+   "doi": "10.31083/ap53136",
+   "title": "Minor Proteins Involved in Neuronal Functions in Serum of Patients With Major Mental Disorders According to Proteomic Analysis",
+   "year": "2026",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "8898021",
+   "doi": "10.1152/ajprenal.1996.271.4.f900",
+   "title": "Megalin/gp330 mediates uptake of albumin in renal proximal tubule",
+   "year": "1996",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "7803716",
+   "doi": "",
+   "title": "Immunological localization of glycoprotein 330, low density lipoprotein receptor related protein and 39 kDa receptor associated protein in embryonic mouse tissues.",
+   "year": "1994",
+   "subcollection": "LRP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:54:54Z"
+  },
+  {
+   "pmid": "43150912",
+   "doi": "10.1002/ajmg.a.70372",
+   "title": "Bi‐Allelic Pathogenic Variants in LTBP2 Are Associated With Marfanoid Features, a Case Report and Review of the Literature",
+   "year": "2026",
+   "subcollection": "LTBP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:59:33Z"
+  },
+  {
+   "pmid": "43123608",
+   "doi": "10.1073/pnas.2609068123",
+   "title": "A missense mutation in LTBP2 remodels extracellular matrix to augment BMP2 bioavailability and drive skeletal overgrowth",
+   "year": "2026",
+   "subcollection": "LTBP2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T20:59:33Z"
+  },
+  {
+   "pmid": "42398767",
+   "doi": "10.1016/j.preteyeres.2026.101491",
+   "title": "Visual arrestin-1: how did we learn what we know today about this protein?",
+   "year": "2026",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "42348681",
+   "doi": "10.1126/science.adz3996",
+   "title": "Structural insights into spectral tuning and retinal exchange in cone visual pigments",
+   "year": "2026",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "1840482",
+   "doi": "10.1016/0006-291x(91)91537-m",
+   "title": "Isolation and characterization of lamprey rhodopsin cDNA",
+   "year": "1991",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "3231685",
+   "doi": "10.1111/j.1751-1097.1988.tb02852.x",
+   "title": "PHOTOEXCITATION OF RHODOPSIN: CONFORMATION CHANGES IN THE CHROMOPHORE, PROTEIN AND ASSOCIATED LIPIDS AS DETERMINED BY FTIR DIFFERENCE SPECTROSCOPY",
+   "year": "1988",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "38489248",
+   "doi": "10.1021/acs.jpcb.3c07891",
+   "title": "Color Tuning in Bovine Rhodopsin through Polarizable Embedding",
+   "year": "2024",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "41775964",
+   "doi": "10.1038/s42003-026-09774-w",
+   "title": "G-protein activation of the dark-state conformation of the visual G protein-coupled receptor rhodopsin by releasing critical structural constraints",
+   "year": "2026",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:30:38Z"
+  },
+  {
+   "pmid": "27445306",
+   "doi": "10.1126/science.aag0291",
+   "title": "Structure of a yeast activated spliceosome at 3.5 Å resolution",
+   "year": "2016",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "32494006",
+   "doi": "10.1038/s41586-020-2344-3",
+   "title": "Molecular architecture of the human 17S U2 snRNP",
+   "year": "2020",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "30765413",
+   "doi": "10.1101/cshperspect.a032391",
+   "title": "Structural Basis of Nuclear pre-mRNA Splicing: Lessons from Yeast",
+   "year": "2019",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "27377154",
+   "doi": "10.1038/ncomms11997",
+   "title": "A spliceosome intermediate with loosely associated tri-snRNP accumulates in the absence of Prp28 ATPase activity",
+   "year": "2016",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "38537639",
+   "doi": "10.1016/j.molcel.2024.02.039",
+   "title": "The splicing regulators RBM5 and RBM10 are subunits of the U2 snRNP engaged with intron branch sites on chromatin",
+   "year": "2024",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "34276781",
+   "doi": "10.3389/fgene.2021.676971",
+   "title": "U5 snRNA Interactions With Exons Ensure Splicing Precision",
+   "year": "2021",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "31110137",
+   "doi": "10.1261/rna.070649.119",
+   "title": "Cus2 enforces the first ATP-dependent step of splicing by binding to yeast SF3b1 through a UHM–ULM interaction",
+   "year": "2019",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "39187383",
+   "doi": "10.1261/rna.080198.124",
+   "title": "Branch site recognition by the spliceosome",
+   "year": "2024",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-09T21:36:00Z"
+  },
+  {
+   "pmid": "43147061",
+   "doi": "10.1063/5.0355781",
+   "title": "Early parametric gain of a driven anharmonic oscillator: Initial-state moments and the leading quantum correction",
+   "year": "2026",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-09T21:36:03Z"
+  },
   {
    "pmid": "38182156",
    "doi": "",
@@ -295,16 +915,6 @@
    "pmid": "43132430",
    "doi": "10.1080/09540121.2026.2772256",
    "title": "“Can I really become a normal person?”: A qualitative exploration of U = U acceptance among older people living with HIV in China",
-   "year": "2026",
-   "subcollection": "RNU2-2",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-12-08T19:16:59Z"
-  },
-  {
-   "pmid": "43147061",
-   "doi": "10.1063/5.0355781",
-   "title": "Early parametric gain of a driven anharmonic oscillator: Initial-state moments and the leading quantum correction",
    "year": "2026",
    "subcollection": "RNU2-2",
    "category": "6 - Genes",
@@ -11490,236 +12100,6 @@
    "category": "6 - Genes",
    "source": "source:recent",
    "uploaded_at": "2026-10-15T12:30:46Z"
-  },
-  {
-   "pmid": "23334697",
-   "doi": "10.1177/0192623312470764",
-   "title": "Xenobiotic Perturbation of ER Stress and the Unfolded Protein Response",
-   "year": "2013",
-   "subcollection": "ATF6",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:24:44Z"
-  },
-  {
-   "pmid": "34497400",
-   "doi": "10.1038/s41431-021-00957-z",
-   "title": "Fond farewell to clinical utility gene cards",
-   "year": "2021",
-   "subcollection": "FRMD7",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:40:53Z"
-  },
-  {
-   "pmid": "31525464",
-   "doi": "10.1016/j.jaapos.2019.07.002",
-   "title": "COL4A1 MUTATIONS IN TWO INFANTS WITH CONGENITAL CATARACTS AND PORENCEPHALY: AN OPHTHALMOLOGIC PERSPECTIVE",
-   "year": "2019",
-   "subcollection": "FYCO1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:41:33Z"
-  },
-  {
-   "pmid": "15845035",
-   "doi": "10.1046/j.1469-1809.2005.00159.x",
-   "title": "A Dominant form of Congenital Stationary Night Blindness (adCSNB) in a Large Chinese Family",
-   "year": "2005",
-   "subcollection": "GNAT1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:42:47Z"
-  },
-  {
-   "pmid": "35868845",
-   "doi": "10.1136/annrheumdis-2022-222629",
-   "title": "Gain-of-function mutations in ALPK1 cause an NF-κB-mediated autoinflammatory disease: functional assessment, clinical phenotyping and disease course of patients with ROSAH syndrome",
-   "year": "2022",
-   "subcollection": "GNAT2",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:43:04Z"
-  },
-  {
-   "pmid": "22325362",
-   "doi": "10.1016/j.ajhg.2011.12.006",
-   "title": "GPR179 Is Required for Depolarizing Bipolar Cell Function and Is Mutated in Autosomal-Recessive Complete Congenital Stationary Night Blindness",
-   "year": "2012",
-   "subcollection": "GPR179",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:43:36Z"
-  },
-  {
-   "pmid": "20577274",
-   "doi": "10.1038/eye.2010.91",
-   "title": "Attitudes of patients and relatives/carers towards genetic testing for inherited retinal disease",
-   "year": "2010",
-   "subcollection": "GRK1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:44:43Z"
-  },
-  {
-   "pmid": "14632161",
-   "doi": "10.1076/ceyr.27.2.95.15953",
-   "title": "Low expression of rhodopsin kinase in pineal gland in Royal College of Surgeons rat",
-   "year": "2003",
-   "subcollection": "GRK1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:44:43Z"
-  },
-  {
-   "pmid": "11702989",
-   "doi": "10.1038/eye.2001.212",
-   "title": "Retinitis pigmentosa with osteochondrodysplasia in siblings",
-   "year": "2001",
-   "subcollection": "GRK1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:44:43Z"
-  },
-  {
-   "pmid": "33487232",
-   "doi": "10.1016/j.jpeds.2020.08.075",
-   "title": "50 Years Ago in T J P",
-   "year": "2021",
-   "subcollection": "GZF1",
-   "category": "6 - Genes",
-   "source": "source:search",
-   "uploaded_at": "2026-10-14T11:46:16Z"
-  },
-  {
-   "pmid": "35096838",
-   "doi": "10.3389/fcell.2021.810020",
-   "title": "Retinal Development and Pathophysiology in Kcnj13 Knockout Mice",
-   "year": "2022",
-   "subcollection": "KCNJ13",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:48:42Z"
-  },
-  {
-   "pmid": "37790395",
-   "doi": "10.1016/j.celrep.2025.115746",
-   "title": "Division of labor among H3K4 methyltransferases defines distinct facets of homeostatic plasticity",
-   "year": "2025",
-   "subcollection": "KMT2D",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:50:48Z"
-  },
-  {
-   "pmid": "39908143",
-   "doi": "10.1016/j.celrep.2025.115272",
-   "title": "KMT2C/KMT2D-dependent H3K4me1 mediates changes in DNA replication timing and origin activity during a cell fate transition",
-   "year": "2025",
-   "subcollection": "KMT2D",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:50:48Z"
-  },
-  {
-   "pmid": "38579707",
-   "doi": "10.1016/j.str.2024.03.005",
-   "title": "MLL4 binds TET3",
-   "year": "2024",
-   "subcollection": "KMT2D",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:50:48Z"
-  },
-  {
-   "pmid": "41205575",
-   "doi": "10.1016/j.bbrc.2025.152837",
-   "title": "Down-regulation of KMT2D mitigates neointimal hyperplasia following carotid artery injury in diabetic rats",
-   "year": "2025",
-   "subcollection": "KMT2D",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:50:48Z"
-  },
-  {
-   "pmid": "33362253",
-   "doi": "10.1371/journal.pcbi.1007988",
-   "title": "Classification and phylogeny for the annotation of novel eukaryotic GNAT acetyltransferases",
-   "year": "2020",
-   "subcollection": "NAA15",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T11:58:40Z"
-  },
-  {
-   "pmid": "42719345",
-   "doi": "10.1016/j.mitoco.2026.01.001",
-   "title": "Mitochondrial NMNAT3 reduces amyloid aggregates in Drosophila and alters the amyloid processing in the 3xTgAD mouse",
-   "year": "2026",
-   "subcollection": "NMNAT1",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:02:33Z"
-  },
-  {
-   "pmid": "40317544",
-   "doi": "10.1096/fj.202402980r",
-   "title": "Mouse NR2E3 R296Q Mutation Disrupts Photoreceptor Developmental Paradigm and Leads to Early‐Onset Progressive Retinal Degeneration by Suppressing RXRG Signaling",
-   "year": "2025",
-   "subcollection": "NR2E3",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:03:57Z"
-  },
-  {
-   "pmid": "35245286",
-   "doi": "10.1371/journal.pgen.1009841",
-   "title": "Rod genesis driven by mafba in an nrl knockout zebrafish model with altered photoreceptor composition and progressive retinal degeneration",
-   "year": "2022",
-   "subcollection": "NRL",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:06:05Z"
-  },
-  {
-   "pmid": "26565912",
-   "doi": "10.1016/j.celrep.2015.09.075",
-   "title": "Mitochondrial Protection by Exogenous Otx2 in Mouse Retinal Neurons",
-   "year": "2015",
-   "subcollection": "OTX2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:10:37Z"
-  },
-  {
-   "pmid": "32629812",
-   "doi": "10.3390/ijms21134638",
-   "title": "Acquisition of the Midbrain Dopaminergic Neuronal Identity",
-   "year": "2020",
-   "subcollection": "OTX2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:10:37Z"
-  },
-  {
-   "pmid": "9758418",
-   "doi": "10.1111/j.1600-0625.1998.tb00324.x",
-   "title": "Human tyrosinase related protein‐1 (TRP‐1) does not function as a DHICA oxidase activity in contrast to murine TRP‐1",
-   "year": "1998",
-   "subcollection": "TYR",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:29:50Z"
-  },
-  {
-   "pmid": "16963483",
-   "doi": "10.1136/jmg.2006.044784",
-   "title": "Development of a genotyping microarray for Usher syndrome",
-   "year": "2006",
-   "subcollection": "USH2A",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-14T12:34:16Z"
   }
  ]
 }
