@@ -9,9 +9,12 @@ library holds attachment rows whose file never landed anywhere (no local file,
 no storage folder, no storageHash), and an item like that has a child but no
 bytes. Keying on the child alone would silently skip them.
 
-Uploads go through the Zotero API, so bytes land server-side and sync back down
-into storage/. That is the same path every existing imported_file attachment
-took.
+Attachments go through Zotero desktop's local API (Zotero 10+,
+bio_toolkit.clients.zotero_local): the PDF lands only in the local storage/, which
+OneDrive shares between machines. Nothing is uploaded to zotero.org (no paid
+storage; file syncing is off). Zotero must be running with "Allow other applications
+on this computer to communicate with Zotero" ticked, and a local key must exist
+(bio_toolkit.config.zotero_local_api_key()). There is no upload fallback.
 
 Design: lab/docs/superpowers/specs/2026-08-20-corpus-single-source-design.md
 """
@@ -131,20 +134,22 @@ def main(argv: list[str] | None = None) -> int:
             print(f"   {w.citekey:<28} -> {w.parent_key}  ({w.path.name})")
         if len(work) > 20:
             print(f"   ... and {len(work) - 20} more")
-        print("\n(dry run -- nothing uploaded)")
+        print("\n(dry run -- nothing attached)")
         return 0
 
-    from genebot.runtime import zotero_credentials
-    from pyzotero import zotero as pyz
+    from bio_toolkit.clients.zotero_local import LocalZotero
 
-    group_id, api_key = zotero_credentials()
-    zot = pyz.Zotero(group_id, "group", api_key)
+    local = LocalZotero.connect(group_id=args.group_id)
+    if local is None:
+        print("Zotero's local API is not reachable (Zotero closed, the setting off, or no local key). "
+              "Nothing attached: there is no upload fallback.", file=sys.stderr)
+        return 2
 
     rows = list(skipped)
     failures = 0
     for i, w in enumerate(work, 1):
         try:
-            zot.attachment_simple([str(w.path)], w.parent_key)
+            local.attach_pdf(w.parent_key, w.path.read_bytes(), f"{w.citekey}.pdf")
             rows.append({"citekey": w.citekey, "parent_key": w.parent_key,
                          "file": w.path.name, "status": "attached"})
             print(f"  [{i}/{len(work)}] {w.citekey}")

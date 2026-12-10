@@ -108,7 +108,7 @@ def test_classify_handles_missing_file(tmp_path):
     assert attach_pdfs.classify(tmp_path / "nope.pdf") == "unreadable"
 
 
-# -- the CLI's write path, with pyzotero mocked ------------------------------
+# -- the CLI's write path, with Zotero's local API mocked --------------------
 
 def test_dry_run_uploads_nothing(tmp_path, tmp_zotero, capsys):
     src = _src(tmp_path, brand_new=PDF)
@@ -125,3 +125,34 @@ def test_dry_run_reports_the_real_fixture_gaps(tmp_path, tmp_zotero, capsys):
                       "--data-dir", str(tmp_zotero.data_dir), "--dry-run"])
     out = capsys.readouterr().out
     assert "to attach          : 1" in out
+
+
+class _FakeLocal:
+    def __init__(self):
+        self.attached = []
+
+    def attach_pdf(self, parent_key, data, filename):
+        self.attached.append((parent_key, filename, data))
+        return "NEWATT01"
+
+
+def test_write_attaches_through_the_local_api(tmp_path, tmp_zotero, monkeypatch):
+    from bio_toolkit.clients import zotero_local
+    fake = _FakeLocal()
+    monkeypatch.setattr(zotero_local.LocalZotero, "connect", classmethod(lambda cls, *a, **k: fake))
+    src = _src(tmp_path, **{"2006_zeta": PDF})
+    rc = attach_pdfs.main(["--source", str(src), "--db", str(tmp_zotero.db), "--data-dir", str(tmp_zotero.data_dir),
+                           "--report", str(tmp_path / "r.csv")])
+    assert rc == 0 and [(f, d) for _, f, d in fake.attached] == [("2006_zeta.pdf", PDF)]
+    assert "attached" in (tmp_path / "r.csv").read_text(encoding="utf-8")
+
+
+def test_write_refuses_without_the_local_api_and_never_uploads(tmp_path, tmp_zotero, monkeypatch, capsys):
+    from bio_toolkit.clients import zotero_local
+    monkeypatch.setattr(zotero_local.LocalZotero, "connect", classmethod(lambda cls, *a, **k: None))
+    import pyzotero.zotero as pyz
+    monkeypatch.setattr(pyz.Zotero, "attachment_simple", lambda *a, **k: (_ for _ in ()).throw(AssertionError("upload")))
+    src = _src(tmp_path, **{"2006_zeta": PDF})
+    rc = attach_pdfs.main(["--source", str(src), "--db", str(tmp_zotero.db), "--data-dir", str(tmp_zotero.data_dir),
+                           "--report", str(tmp_path / "r.csv")])
+    assert rc == 2 and "no upload fallback" in capsys.readouterr().err
