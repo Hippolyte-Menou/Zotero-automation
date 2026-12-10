@@ -19,8 +19,8 @@ from genebot import identifiers
 logger = logging.getLogger(__name__)
 
 # Staging area for freshly downloaded PDFs. Zotero owns the corpus; these files
-# are waiting to be uploaded into it by attach_pdfs.py, and nothing reads papers
-# from here.
+# wait to be attached to it by attach_pdfs.py (locally, never uploaded), and
+# nothing reads papers from here.
 PDF_SAVE_DIR = incoming_dir()
 UNPAYWALL_EMAIL = "h.menou@ucl.ac.uk"
 

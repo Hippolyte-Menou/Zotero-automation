@@ -120,9 +120,10 @@ def fetch_pdfs(
                 logger.info(f"  Saved via {source}: {filename}")
 
                 # Staged only. Zotero owns the corpus, and attachments are
-                # created by attach_pdfs.py, which uploads the bytes through the
-                # API. The old linked-file path produced zero attachments in the
-                # group library -- linkMode 2 does not survive group sync.
+                # created by attach_pdfs.py, locally through Zotero's local API
+                # (never uploaded). The old linked-file path produced zero
+                # attachments in the group library -- linkMode 2 does not survive
+                # group sync.
                 stats[source] += 1
 
                 time.sleep(rate_limit)
