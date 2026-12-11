@@ -26,12 +26,19 @@ jobs:
           cache: 'pip'
 
       - name: Install dependencies
+        env:
+          BIO_TOOLKIT_DEPLOY_KEY: ${{ secrets.BIO_TOOLKIT_DEPLOY_KEY }}
         run: |
           pip install -r requirements.txt
-          # bio_toolkit = shared lab toolkit (own public repo). Pinned to a commit
-          # for reproducible CI; bump this SHA (or switch to @master to auto-track)
-          # when the toolkit changes.
-          pip install "bio_toolkit @ git+https://github.com/Hippolyte-Menou/bio_toolkit.git@a460173decd03ea0bc65dd2690f693210a2b2541"
+          # bio_toolkit = shared lab toolkit (own private repo), read with a
+          # read-only deploy key. Pinned to a commit for reproducible CI; bump
+          # this SHA (or switch to @master to auto-track) when the toolkit changes.
+          key="$RUNNER_TEMP/bio_toolkit_key"
+          install -m 600 /dev/null "$key"
+          printf '%s\n' "$BIO_TOOLKIT_DEPLOY_KEY" > "$key"
+          GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" \
+            pip install "bio_toolkit @ git+ssh://git@github.com/Hippolyte-Menou/bio_toolkit.git@a460173decd03ea0bc65dd2690f693210a2b2541"
+          rm "$key"
 
       - name: Fetch previous data from gh-pages
         run: |
