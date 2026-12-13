@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T10:15:18Z",
+  "generated_at": "2026-12-13T15:55:06Z",
   "threshold_k": 0,
-  "total_evaluated": 33646,
-  "total_flagged": 556,
+  "total_evaluated": 34647,
+  "total_flagged": 558,
   "total_dismissed": 0,
-  "total_unresolvable": 62,
+  "total_unresolvable": 66,
   "hierarchy": {
     "1 - Anatomy": [
       "Adnexal structures",
@@ -94,6 +94,7 @@
       "ALMS1",
       "APC",
       "ARID1B",
+      "ARID2",
       "ARL3",
       "ARR3",
       "ATAD3A",
@@ -171,6 +172,7 @@
       "RNU4ATAC",
       "RP1",
       "RP2",
+      "RPE65",
       "RPGR",
       "RPGRIP1",
       "RPGRIP1L",
@@ -2200,32 +2202,6 @@
       "subcollection": "BBS1"
     },
     {
-      "pmid": "23141518",
-      "doi": "",
-      "zotero_key": "WPRFABTR",
-      "title": "[Progress on study of achromatopsia and targeted gene therapy].",
-      "authors": [
-        [
-          "Xufeng",
-          "Dai"
-        ],
-        [
-          "Jijing",
-          "Pang"
-        ]
-      ],
-      "journal": "PubMed",
-      "year": "2012",
-      "abstract": "Achromatopsia is an early onset retinal dystrophy that causes severe visual impairment. To date, four genes have been found to be implicated in achromatopsia-associated mutations: guanine nucleotide-binding protein (GNAT2), cyclic nucleotide-gated channel alpha-3 (CNGA3), cyclic nucleotide-gated channel beta-3 (CNGB3) and phosphodiesterase 6C (PDE6C). Even with early onset, the slow progress and the good responses to gene therapy in animal models render achromatopsia a very attractive candidate for human gene therapy after the successful of the Phase I clinical trials of Leber's congenital amaurosis. With the development of molecular genetics and the therapeutic gene replacement technology, the adeno-associated viral (AAV) vector-mediated gene therapy for achromatopsia in the preclinical animal experiments achieved encouraging progress in the past years. This article briefly reviews the recent research achievements of achromatopsia with gene therapy.",
-      "cited_by_count": 1,
-      "centrality": 0,
-      "source_tags": [
-        "source:search"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "PDE6C"
-    },
-    {
       "pmid": "4277269",
       "doi": "",
       "zotero_key": "GZ5QS9JE",
@@ -3404,6 +3380,23 @@
       ],
       "category": "1 - Anatomy",
       "subcollection": "Vascularization and innervation"
+    },
+    {
+      "pmid": "36456697",
+      "doi": "10.1038/s41386-022-01489-w",
+      "zotero_key": "7PZDQS8G",
+      "title": "ACNP 61st Annual Meeting: Keyword Index",
+      "authors": [],
+      "journal": "Neuropsychopharmacology",
+      "year": "2022",
+      "abstract": "",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "ARID2"
     },
     {
       "pmid": "",
@@ -6030,7 +6023,7 @@
     {
       "pmid": "42940806",
       "doi": "10.3390/e28101084",
-      "zotero_key": "TNCPWKN6",
+      "zotero_key": "ZUUQX6NW",
       "title": "Bridging Machine Learning and Algorithmic Information Theory, Part VII: Algorithmic Information Kernels and Kernel Discrepancies on Countable Spaces",
       "authors": [
         [
@@ -7030,52 +7023,6 @@
       "subcollection": "ATAD3A"
     },
     {
-      "pmid": "",
-      "doi": "10.1097/wno.0000000000001393",
-      "zotero_key": "SFF9VQJE",
-      "title": "Clinical Correlation Between Vertical Gaze Palsy and Midbrain Volume in Progressive Supranuclear Palsy.",
-      "authors": [
-        [
-          "KA",
-          "Buch"
-        ],
-        [
-          "MA",
-          "Bouffard"
-        ],
-        [
-          "RH",
-          "Kardon"
-        ],
-        [
-          "AA",
-          "Wills"
-        ],
-        [
-          "CM",
-          "Privitera"
-        ],
-        [
-          "M",
-          "Sharma"
-        ],
-        [
-          "SH",
-          "Wray"
-        ]
-      ],
-      "journal": "Journal of neuro-ophthalmology : the official journal of the North American Neuro-Ophthalmology Society",
-      "year": "2022",
-      "abstract": "",
-      "cited_by_count": 7,
-      "centrality": 0,
-      "source_tags": [
-        "source:deep-search"
-      ],
-      "category": "1 - Anatomy",
-      "subcollection": "Comparative Anatomy"
-    },
-    {
       "pmid": "41996232",
       "doi": "10.31348/2026/18",
       "zotero_key": "9JX8PQ9V",
@@ -7157,6 +7104,60 @@
       "centrality": 0,
       "source_tags": [
         "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "ARID1B"
+    },
+    {
+      "pmid": "38182156",
+      "doi": "",
+      "zotero_key": "H3PK4BDJ",
+      "title": "Coffin-Siris Syndrome: Case Series of Three Patients and a Novel ARID2 Variant.",
+      "authors": [
+        [
+          "Donghyun",
+          "Shin"
+        ],
+        [
+          "Yoo Jung",
+          "Lee"
+        ],
+        [
+          "Yoon Hee",
+          "Jo"
+        ],
+        [
+          "Juhyun",
+          "Kong"
+        ],
+        [
+          "Yun‐Jin",
+          "Lee"
+        ],
+        [
+          "Sang Ook",
+          "Nam"
+        ],
+        [
+          "Bo Lyun",
+          "Lee"
+        ],
+        [
+          "Seung Hwan",
+          "Oh"
+        ],
+        [
+          "Young Mi",
+          "Kim"
+        ]
+      ],
+      "journal": "PubMed",
+      "year": "2023",
+      "abstract": "Coffin-Siris syndrome (CSS) is a rare congenital disorder characterized by coarse facial features, intellectual disability or developmental delay, and aplasia or hypoplasia of the tips of the fifth finger and/or toes. Mutations in genes affecting the switch/sucrose non-fermenting ATP-dependent chromatin remodeling complex are reported to cause CSS. Here, we describe three CSS patients. Two girls aged 3 and 2 years old presented with global developmental delay, poor growth, and a dysmorphic face. Whole-exome sequencing (WES) was performed and they were diagnosed with CSS due to heterozygous frameshift variants (c.3443_3444del, p.Lys1148ArgfsTer9 and c.2869_2890del, p.Pro957CysfsTer20) in ARID1B A 2-year-old girl presented with gross motor delay and dysmorphic face. She was diagnosed with CSS due to a novel heterozygous frameshift variant (c.4942_4943del: p.Gln1648GlyfsTer8) in ARID2.",
+      "cited_by_count": 1,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
       ],
       "category": "6 - Genes",
       "subcollection": "ARID1B"
@@ -8483,6 +8484,32 @@
       "subcollection": ""
     },
     {
+      "pmid": "43112531",
+      "doi": "10.1097/icb.0000000000002022",
+      "zotero_key": "9TQC8EC9",
+      "title": "Delayed Auto-Closure of a Macular Hole Under Long-Term Silicone Oil Tamponade After Repair of Macular Hole Retinal Detachment",
+      "authors": [
+        [
+          "Sriharanathan",
+          "Poopalaratnam"
+        ],
+        [
+          "Saheela",
+          "Parathan"
+        ]
+      ],
+      "journal": "Retinal Cases & Brief Reports",
+      "year": "2026",
+      "abstract": "PURPOSE: To report delayed anatomical closure of a persistent macular hole under long-term silicone oil tamponade following macular hole retinal detachment repair. METHODS: Observational case report of a 62-year-old male with a pseudophakic macular hole retinal detachment associated with proliferative vitreoretinopathy grade A, managed with pars plana vitrectomy, internal limiting membrane peeling, and silicone oil tamponade, followed with serial optical coherence tomography examinations. RESULTS: The macular hole remained open for at least 6-7 months postoperatively despite complete retinal reattachment. Subsequent OCT demonstrated complete macular hole closure under silicone oil. After silicone oil removal, anatomical closure remained stable with improved visual acuity, with final best-corrected visual acuity of 20/50 (0.4 logMAR) recorded in January 2026. CONCLUSION: Macular hole closure may occur after prolonged persistence under silicone oil tamponade. Extended observation with serial OCT may be justified in selected, anatomically stable eyes following macular hole retinal detachment repair.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "BEST1"
+    },
+    {
       "pmid": "",
       "doi": "10.1002/cne.1146",
       "zotero_key": "7UVHGZQF",
@@ -8973,6 +9000,28 @@
       ],
       "category": "1 - Anatomy",
       "subcollection": "Comparative Anatomy"
+    },
+    {
+      "pmid": "43147061",
+      "doi": "10.1063/5.0355781",
+      "zotero_key": "NNP7IWP5",
+      "title": "Early parametric gain of a driven anharmonic oscillator: Initial-state moments and the leading quantum correction",
+      "authors": [
+        [
+          "Alexander M.",
+          "Tishin"
+        ]
+      ],
+      "journal": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+      "year": "2026",
+      "abstract": "A parametrically driven anharmonic oscillator started from a narrow isotropic state can initially grow more slowly than its linear part, because the state samples the anharmonic region of the potential. We derive this reduction of the early gain from a closed hierarchy of phase-space moments and test it against exact quantum dynamics and classical Liouville transport for frequency-modulated quartic (Kerr) and cosine wells. To first order in the scaled anharmonicity χ = ℏeff|U|/Ω0, the classical reduction depends on the initial distribution only through the ratio 〈u2〉/〈u〉 of its action moments. Ensembles started from Wigner, Husimi, Fock-state, and moment-matched positive distributions approach the predicted dependence as χ decreases, and Wigner negativity plays no role at this order. The quantum correction enters at order χ2 through the Moyal term, whose leading coefficient is the same for every isotropic initial state at fixed potential, drive, and fit window. The hierarchy predicts it without adjustable parameters, to within 11% for ℏeff ≤ 0.25 at three drive amplitudes. At long times, truncated Wigner dynamics follows the quantum covariance to within 1.2% up to the first saturation for ℏeff ≤ 0.125 and then fails, because the quantum state refocuses while the classical ensemble dephases. The 5% break time grows from 26 to 96 in units of 1/Ω0 between ℏeff = 0.5 and 0.03, closer to ln(1/ℏeff) than to a power law, at nearly the same rate in units of the Floquet exponent for regular motion and with a chaotic layer near the origin.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RNU2-2"
     },
     {
       "pmid": "42463897",
@@ -12346,6 +12395,28 @@
       "subcollection": "IMPG1"
     },
     {
+      "pmid": "20186793",
+      "doi": "10.1002/ajmg.a.33289",
+      "zotero_key": "STF2UV99",
+      "title": "In this issue",
+      "authors": [
+        [
+          "Deborah T.",
+          "Levenson"
+        ]
+      ],
+      "journal": "American Journal of Medical Genetics Part A",
+      "year": "2010",
+      "abstract": "Swarr et al (p. 565) offer several new findings about Potocki-Shaffer syndrome (PSS), a contiguous gene syndrome associated with deletions in 11p11.2. PSS is marked by openings in the two bones that form the top and sides of the skull, multiple benign bone tumors called exostoses, intellectual disability, delayed development, a distinctive facial appearance, and problems with vision. In this study, researchers identified and evaluated six patients with PSS according to a protocol that included assessments by practitioners of several medical specialties and various diagnostic studies. The researchers also used array comparative genomic hybridization to further characterize the deletion in five patients. The researchers newly identified an association of PSS syndrome with sensorineural hearing loss and autistic behaviors. The study data also highlight the characteristic facial features, biparietal foramina, moderate-to-severe developmental delay and intellectual disability, myopia and strabismus, and multiple exostoses already seen with this disorder. Based on these findings and a review of the 31 previously reported cases of PSS, the researchers made recommendations for the care of children with the syndrome. These include referral to early childhood intervention and a developmental-behavioral specialist at the time of diagnosis, a full skeletal survey at diagnosis or by age three, and screening for strabismus and nystagmus by primary care providers at every well-child examination, with referral to a pediatric ophthalmologist at diagnosis or by age six months. The researchers also suggest that infants with PSS be evaluated for sensorineural hearing loss by three months of age and get a behavioral audiogram at age one year and annually thereafter. Parents of children with PSS should get fluorescence in situ hybridization (FISH) studies to find chromosomal rearrangements that would increase risk of PSS in future offspring, researchers write. Castori et al (p. 556) describe the natural history and various manifestations of hypermobility type Ehlers-Danlos syndrome (HT-EDS). A relatively frequent but commonly misdiagnosed variant of Ehlers-Danlos syndrome, HT-EDS is characterized mainly by marked joint instability and mild cutaneous involvement, while additional manifestations include chronic pain, asthenia, and gastrointestinal and pelvic dysfunction. The researchers report on 21 patients selected from a group of 40 subjects with suspected mild hereditary connective tissue disorder. They outline six distinct clinical presentations in a tabulation the authors describe as mnemonic for clinical geneticists attempting to accurately diagnose this condition. HT-EDS's natural history includes three phases—hypermobility, pain, and stiffness—which the researchers delineate based on distinguishing manifestations.1 Main manifestations of Ehlers-Danlos syndrome hypermobility type. Joint hypermobility (e-i): hyperextension of the thumb in passive apposition to the flexor aspect of the forearm (e), hyperextension of the elbow (f) and knee (g) beyond 10°, forward flexion of the trunk with the knees extended and the palms resting flat on the floor (h), and hyperextension of the mecarpophalangeal joint of the V finger in passive dorsiflexion beyond 90° (i). They also identify a group of additional, apparently uncommon abnormalities associated with HT-EDS. These include dolichocolon, dysphonia, and Arnold-Chiari type I malformation. Further investigation of these abnormalities may contribute to an understanding of the pathogenesis of the protean manifestations of HT-EDS and lead to more effective evaluation and management of affected individuals, according to researchers. FOXE3 mutations represent an important cause of nonsyndromic autosomal recessive bilateral microphthalmia, write Reis et al (p. 582).1 Patient photographs. B: Patient 1 with prosthetics removed demonstrating bilateral severe microphthalmia. Because autosomal dominant and recessive mutations in FOXE3 among humans have been associated with variable phenotypes, including anterior segment anomalies, cataracts, and microphthalmia, the researchers sequenced FOXE3 in 116 probands. The spectrum of ocular defects in these probands ranged from anterior segment dysgenesis and cataract to anophthalmia/microphthalmia. The researchers found recessive FOXE3 mutations in four of 26 probands affected with bilateral microphthalmia, representing 15% of all bilateral microphthalmia and 100% of consanguineous families with this phenotype. FOXE3-positive microphthalmia was accompanied by aphakia and/or corneal defects. The researchers identified missense variants at varying frequencies in patient and control groups. Because some of these variants appear to be race-specific, the researchers emphasized the importance of using race/ethnicity-matched control populations in evaluating the relevance of genetic screening results.",
+      "cited_by_count": 2,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "FOXE3"
+    },
+    {
       "pmid": "",
       "doi": "10.1097/01.ico.0000224648.74095.90",
       "zotero_key": "Z6BDW7AU",
@@ -13746,36 +13817,6 @@
       "subcollection": "Hereditary optic atrophy"
     },
     {
-      "pmid": "26730319",
-      "doi": "10.4103/2008-322x.170351",
-      "zotero_key": "GA8UQXPE",
-      "title": "Lesions simulating retinoblastoma at a tertiary care center",
-      "authors": [
-        [
-          "Fariba",
-          "Ghassemi"
-        ],
-        [
-          "Fatemeh",
-          "Bazvand"
-        ],
-        [
-          "Ali",
-          "Makateb"
-        ]
-      ],
-      "journal": "Journal of Ophthalmic and Vision Research",
-      "year": "2015",
-      "abstract": "The rate of misdiagnosis upon referral to our center was close to 40%. The most common pseudo-retinoblastomas entities include Coats' disease, PHPV and FEVR. An accurate diagnosis is essential for management of pseudo-retinoblastoma cases.",
-      "cited_by_count": 25,
-      "centrality": 0,
-      "source_tags": [
-        "source:search"
-      ],
-      "category": "5 - Pathologies",
-      "subcollection": "Vitreoretinopathies"
-    },
-    {
       "pmid": "42038452",
       "doi": "10.4274/tjo.galenos.2026.65259",
       "zotero_key": "V79IETAW",
@@ -14300,7 +14341,7 @@
     {
       "pmid": "42945440",
       "doi": "10.1159/oph/aeeag019",
-      "zotero_key": "BTKNI9BB",
+      "zotero_key": "DS5HQ4I2",
       "title": "MACULAR STRUCTURE AND FUNCTION IN RETINAL DETACHMENT COMPLICATED BY PROLIFERATIVE VITREORETINOPATHY",
       "authors": [
         [
@@ -14610,6 +14651,82 @@
       ],
       "category": "6 - Genes",
       "subcollection": "KRT12"
+    },
+    {
+      "pmid": "26757501",
+      "doi": "",
+      "zotero_key": "6835MU4J",
+      "title": "Molecular exploration of the R91W (RPE65 gene) in Tunisian patients with early onset retinal dystrophy and early onset retinitis pigmentosa",
+      "authors": [
+        [
+          "Ibtissem",
+          "Chouchene"
+        ],
+        [
+          "Leila",
+          "Largueche"
+        ],
+        [
+          "Kaouther",
+          "Derouiche"
+        ],
+        [
+          "Souad",
+          "Mabrouk"
+        ],
+        [
+          "Sonia",
+          "Abdelhak"
+        ],
+        [
+          "Leila El",
+          "Matri"
+        ]
+      ],
+      "journal": "La Tunisie Médicale",
+      "year": "2015",
+      "abstract": "BACKGROUND: Inherited retinal dystrophies are the major causes of blindness and visual impairment. Visual loss is due to neurosensory retinal and pigment epithelium cells degeneration. The most severe were Leber Congenital amaurosis (LCA), juvenile retinitis pigmentosa (RP) and early onset RP. The LCA and juvenile RP are called «Early Onset Retinal Dystrophy» (EORD). OBJECTIVE: Molecular exploration of the R91W (RPE65 gene) in Tunisian patients with Early Onset Retinal Dystrophy and early onset RP. METHODS: All patients underwent a complete ophthalmological and a general examinations. The R91W exploration was performed by direct sequencing of exon 4 of the RPE65 gene and enzyme digestion. RESULTS: Among 47 patients, 13 were from Nabeul. Twenty three had an EROD with a visual loss under the age of 2 years. Twenty four were with early onset RP and had these symptoms between the ages of 4 and 10 years. The best corrected visual acuity ranged from 2/10 to 1/60. Among the explored 94 chromosomes, the R91W (325C>T) allele was identified in heterozygous state in a sibling from Nabeul. The allele frequency was 2.12% (2/94). CONCLUSION: All our patients had severe forms of RP with a decrease in visual acuity and a wide advanced retinal degeneration. The R91W mutation (325C>T) was not the major cause of EORD and early onset RP among Tunisian patients.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:citation"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RPE65"
+    },
+    {
+      "pmid": "43155906",
+      "doi": "10.2174/0115665240480175260930180635",
+      "zotero_key": "MA2SFTAP",
+      "title": "Molecular Insights about PAX6 in Diabetic Retinopathy Patients: Expression Patterns, Polymorphism and Protein-Level Associations",
+      "authors": [
+        [
+          "Zuhal",
+          "Tunçbilek"
+        ],
+        [
+          "Ayça",
+          "Taş"
+        ],
+        [
+          "Duygu",
+          "Yalınbaş"
+        ],
+        [
+          "Yavuz",
+          "Siliğ"
+        ]
+      ],
+      "journal": "Current Molecular Medicine",
+      "year": "2026",
+      "abstract": "INTRODUCTION: This study investigated the relationship between diabetic retinopathy (DR) and paired box protein 6 (PAX6), a key regulator of retinogenesis that is widely recognized as a master control gene of eye development. METHODS: Human groups of proliferative diabetic retinopathy (PDR) (n=50), nonproliferative diabetic retinopathy (NPDR) (n=50), diabetes mellitus (DM) (n=50), and healthy controls (n=50) were established. Analysis of the PAX6 rs3026393 single nucleotide polymorphism (SNP) was performed using the high-resolution melting (HRM) method. PAX6 gene expression was analyzed using the real-time polymerase chain reaction (RT-PCR) method. Plasma PAX6 protein levels were determined by the enzyme-linked immunosorbent assay (ELISA) technique. RESULTS: According to the findings, it was determined that there was a genetic difference in the PAX6 gene rs3026393 polymorphism between the PDR, NDPR, DM, and control groups. It was found that PAX6 gene expression was decreased in PDR, NPDR, and DM compared to the healthy control group. It was recorded that plasma PAX6 protein levels were decreased in the PDR and NPDR groups and increased in the DM group compared to the healthy control group. DISCUSSION: PAX6 functions as a key transcriptional regulator involved in early eye formation and the proper differentiation of retinal tissues, and it also contributes to pancreatic development and metabolic regulation. Aberrant expression or mutation of PAX6 has been linked to ocular abnormalities such as cataract and microphthalmia, and may predispose to DM by disrupting glucose metabolism pathways. CONCLUSION: PAX6 was found to be associated with DR. Conducting further studies on the relationship between PAX6 and DR may offer significant scientific insights, contributing to a better understanding and potential advancements in DR research.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "PAX6"
     },
     {
       "pmid": "42044428",
@@ -20681,7 +20798,7 @@
     {
       "pmid": "42814012",
       "doi": "10.1097/iae.0000000000005024",
-      "zotero_key": "4NRNJD6C",
+      "zotero_key": "5NA5MIWV",
       "title": "Structure–Function Relationships in Retinitis Pigmentosa: Three-Year Changes in Visual Function and Outer Retinal Layers",
       "authors": [
         [
@@ -22145,28 +22262,6 @@
       "subcollection": ""
     },
     {
-      "pmid": "1457068",
-      "doi": "",
-      "zotero_key": "BH4WJHDH",
-      "title": "The ocularists' management of congenital microphthalmos and anophthalmos.",
-      "authors": [
-        [
-          "Dootz",
-          "Gl"
-        ]
-      ],
-      "journal": "PubMed",
-      "year": "1992",
-      "abstract": "Early socket stimulation is crucial for management of congenital anophthalmos and microphthalmos among infants. Progressive sized hard conformers and lid expansion devices can expand the small socket in these patients. The ocularists' management of these two conditions is discussed and techniques are introduced.",
-      "cited_by_count": 16,
-      "centrality": 0,
-      "source_tags": [
-        "source:seed"
-      ],
-      "category": "",
-      "subcollection": ""
-    },
-    {
       "pmid": "",
       "doi": "10.1167/iovs.12-10234",
       "zotero_key": "EKDHJW4V",
@@ -22909,48 +23004,6 @@
       ],
       "category": "6 - Genes",
       "subcollection": "EYS"
-    },
-    {
-      "pmid": "42704165",
-      "doi": "10.1021/acs.inorgchem.6c02998",
-      "zotero_key": "DC6BRUGX",
-      "title": "U2@ D 3 h (5)-C78: Experimental Validation of a Theoretically Predicted Structure and Insights into U–U Bonding in a Fullerene Cage",
-      "authors": [
-        [
-          "Songlin",
-          "Jiang"
-        ],
-        [
-          "Bowei",
-          "Lv"
-        ],
-        [
-          "Zhiwen",
-          "He"
-        ],
-        [
-          "Zhengkai",
-          "Cao"
-        ],
-        [
-          "Yang‐Rong",
-          "Yao"
-        ],
-        [
-          "Ning",
-          "Chen"
-        ]
-      ],
-      "journal": "Inorganic Chemistry",
-      "year": "2026",
-      "abstract": "The nature of U-U bonding remains one of the most challenging issues in actinide chemistry. Recent theoretical studies have predicted that the fullerene C78 cage can stabilize a U2 dimer in two distinct bonding configurations, namely, a long-bonding model with a weak bond and a short-bonding model featuring a long-sought triple bond. Herein, we report the synthesis, isolation, and molecular characterization of U2@D3h(5)-C78, providing experimental validation of this theoretically proposed system. Single-crystal X-ray diffraction analysis reveals that the U2 dimer is located on the 3-fold axis of the D3h(5)-C78 cage, with a U-U distance of 4.073 Å. This geometry is in good agreement with the predicted long-bonding configuration, indicating a weak bond between the two U atoms. Further analysis indicates a plausible strategy for achieving shorter U-U distances through modulation of cage size. These findings highlight the tunability of U-U bonding in confined carbon cages and provide valuable guidance for the future exploration of higher-order U-U multiple bonding within fullerene cages.",
-      "cited_by_count": 0,
-      "centrality": 0,
-      "source_tags": [
-        "source:recent"
-      ],
-      "category": "6 - Genes",
-      "subcollection": "RNU2-2"
     },
     {
       "pmid": "",
