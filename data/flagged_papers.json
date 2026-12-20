@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T15:55:06Z",
+  "generated_at": "2026-12-20T08:05:24Z",
   "threshold_k": 0,
-  "total_evaluated": 34647,
-  "total_flagged": 558,
+  "total_evaluated": 34772,
+  "total_flagged": 565,
   "total_dismissed": 0,
   "total_unresolvable": 66,
   "hierarchy": {
@@ -3382,6 +3382,28 @@
       "subcollection": "Vascularization and innervation"
     },
     {
+      "pmid": "43183512",
+      "doi": "10.1002/alz71966_003057",
+      "zotero_key": "FIDKFG8B",
+      "title": "Abstract Supplement: Biomarkers.",
+      "authors": [
+        [
+          "Aygun",
+          "Badalova"
+        ]
+      ],
+      "journal": "PubMed Central",
+      "year": "2026",
+      "abstract": "BACKGROUND: Proper name anomia is a common experience that can become unpleasantly amplified in people with dementia (PWD). The Gotcha! app aims to provide practice-based therapy for PWD enabling them to spontaneously retrieve the names of key people in their lives. It has been developed using the principles of errorless learning and spaced retrieval. METHODS: Gotcha! is a digital confrontation naming therapy app. PWD supply images and names of the people they want to be able to name and train on one face per day for six weeks. We employed a single-case experimental design with weekly testing of free-naming in both six-week blocks (pre therapy and during therapy). We interrogated the behavioural data in two ways: 1) a within-subject non-parametric analysis using Tau-U metric (Parker et al. 2011); 2) a parametric group analysis using an ANOVA. MEG data were analysed in SPM. We measured source localised gamma-band (30-80 Hz) power 0-3400 ms after the onset of a face. We ran a group-based 2 × 2 factorial analysis on the resultant images (familiar vs. famous; pre- vs. post-therapy) using a repeated-measures ANOVA to look for changes in power. RESULTS: Results from the first 38 PWD to complete the trial demonstrate: 1) Within-subjects, non-parametric results 89% (34/38) showed a positive trend with better naming during the training phase with 20/38 reaching statistical significance at the individual subject level (Tau-U) 2) ANOVA showed a significant effect at the group level of training F(1,32) = 44.79, p = 0.01Results from the MEG analysis of 26 PWD: We identified a large cluster of 2876 voxels situated in the left anterior temporal lobe (MNI: -54 10 -6, F=8.37, p = 0.001) where gamma reduction was associated with training (pre-post) of familiar faces, but not (untrained) famous faces. CONCLUSION: Gotcha! app-based therapy for proper name anomia works for the majority of PWD in our trial thus far. This is the first study to demonstrate that the left ventral temporal lobe region supports practice-based retrieval of familiar face-name associations in PWD. Being able to freely produce the name of a relative or loved one has a big impact on people's lives.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RNU2-2"
+    },
+    {
       "pmid": "36456697",
       "doi": "10.1038/s41386-022-01489-w",
       "zotero_key": "7PZDQS8G",
@@ -4691,6 +4713,48 @@
       "subcollection": "Adnexal structures"
     },
     {
+      "pmid": "43165140",
+      "doi": "10.1159/cgr/achag013",
+      "zotero_key": "6A5XFXFF",
+      "title": "Angelman syndrome and oculocutaneous albinism type II due to paternal uniparental isodisomy: Case Report",
+      "authors": [
+        [
+          "Ana Mondadori dos",
+          "Santos"
+        ],
+        [
+          "Gabriela Roldão",
+          "Correia‐Costa"
+        ],
+        [
+          "Lúciana Mota",
+          "Bispo"
+        ],
+        [
+          "Tatiana Ferreira de",
+          "Almeida"
+        ],
+        [
+          "Társis Paiva",
+          "Vieira"
+        ],
+        [
+          "Carlos Eduardo",
+          "Steiner"
+        ]
+      ],
+      "journal": "Cytogenetic and Genome Research",
+      "year": "2026",
+      "abstract": "INTRODUCTION: Albinism results from variants in at least 21 genes that affect melanin production or transport and can be limited to the eye or associated with absent pigmentation in the hair and skin, resulting in ocular or oculocutaneous albinism, respectively. Eight subtypes of non-syndromic oculocutaneous albinism and a few syndromic forms are known and have well-defined molecular bases. CASE PRESENTATION: We describe a Brazilian patient with generalized hypopigmentation of the skin, hair, and eyes, and a severe neurobehavioral developmental disorder. Multiple genomic techniques identified paternal isodisomy of chromosome 15, with clinical features consistent with AS, as well as a homozygous deletion of exon 7 in the OCA2 gene causing oculocutaneous albinism type II. CONCLUSION: Although type II oculocutaneous albinism and Angelman syndrome have been documented in at least 6 patients from diverse ethnic backgrounds, in all these reports, the genetic mechanism underlying the association was a maternal deletion of the 15q12q13.1 region, which includes the OCA2 gene, along with a sequence variant or intragenic deletion in OCA2 in the remaining allele. The present patient appears to be the first individual with paternal isodisomy of chromosome 15 and a homozygous variant in the OCA2 gene.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "OCA2"
+    },
+    {
       "pmid": "",
       "doi": "10.1590/0004-282x20200013",
       "zotero_key": "8TVJEDV5",
@@ -5209,6 +5273,36 @@
       ],
       "category": "6 - Genes",
       "subcollection": "GPR143"
+    },
+    {
+      "pmid": "43192247",
+      "doi": "10.1016/j.jfo.2026.105065",
+      "zotero_key": "X4TKRG5M",
+      "title": "Atypical presentation of best vitelliform macular dystrophy with multifocal extrafoveal lesions",
+      "authors": [
+        [
+          "María Luna del",
+          "Castillo"
+        ],
+        [
+          "R.",
+          "Romo-Málaga"
+        ],
+        [
+          "F.J.",
+          "Valentín-Bravo"
+        ]
+      ],
+      "journal": "Journal Français d Ophtalmologie",
+      "year": "2026",
+      "abstract": "",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "BEST1"
     },
     {
       "pmid": "41629334",
@@ -6563,6 +6657,36 @@
       ],
       "category": "6 - Genes",
       "subcollection": "FBN1"
+    },
+    {
+      "pmid": "43196740",
+      "doi": "10.4103/ijo.ijo_2254_25",
+      "zotero_key": "3DR46A59",
+      "title": "Choroidal dystrophies: A comprehensive review – Part II",
+      "authors": [
+        [
+          "Mousumi",
+          "Banerjee"
+        ],
+        [
+          "Anthony G.",
+          "Robson"
+        ],
+        [
+          "Srikanta Kumar",
+          "Padhy"
+        ]
+      ],
+      "journal": "Indian Journal of Ophthalmology",
+      "year": "2026",
+      "abstract": "Choroidal dystrophies represent a diverse spectrum of inherited retinal disorders. marked by gradual degenerative changes of the choroid, retinal pigment epithelium, and photoreceptors. This second part of our comprehensive review focuses on distinct choroidal dystrophies beyond central areolar choroidal dystrophy, including choroideremia, gyrate atrophy, posterior polar annular choroidal dystrophy, peripapillary choroidal dystrophy, and diffuse choroidal dystrophy. Through a systematic review of the literature, we explore the clinical presentation, genetic basis, diagnostic modalities, and management strategies of these rare entities. Choroideremia, an X-linked condition arising from CHM mutations, manifests as progressive night blindness and peripheral visual field constriction, whereas female carriers typically exhibit subtle, radially oriented autofluorescence changes. Gyrate atrophy is an autosomal recessive disease associated with OAT gene mutations, characterized clinically by hyperornithinemia and scalloped areas of chorioretinal atrophy, with systemic features such as muscle weakness and cognitive impairment. Posterior polar annular and peripapillary dystrophies exhibit unique patterns of localized chorioretinal degeneration, whereas diffuse choroidal dystrophy shows widespread atrophy predominantly involving the posterior pole. Recent advances in multimodal imaging alongside next-generation genetic testing have refined disease characterization and diagnosis. Despite overlapping phenotypes, each dystrophy demonstrates distinct clinical patterns, inheritance modes, and progression rates, emphasizing the need for individualized diagnosis and management. Understanding these diseases' genetic and phenotypic diversity is crucial for proper counseling, monitoring progression of the disease, and guiding future therapeutic interventions. Continued research into genotype-phenotype correlations and emerging therapies holds promise for improving patient outcomes.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "CHM"
     },
     {
       "pmid": "",
@@ -10635,6 +10759,44 @@
       ],
       "category": "6 - Genes",
       "subcollection": "RS1"
+    },
+    {
+      "pmid": "43166706",
+      "doi": "10.1016/j.mbs.2026.109874",
+      "zotero_key": "DZ9X54AN",
+      "title": "Fractal-Fractional Modeling of Monkey-pox Transmission Dynamics: Optimal Control Strategies and Numerical Analysis",
+      "authors": [
+        [
+          "T.M.",
+          "Soliman"
+        ],
+        [
+          "Nasser Hassan",
+          "Sweilam"
+        ],
+        [
+          "Seham Mahyoub",
+          "Al-Mekhlafi"
+        ],
+        [
+          "Muner M. Abou",
+          "Hasan"
+        ],
+        [
+          "N.R.",
+          "Altalhi"
+        ]
+      ],
+      "journal": "Mathematical Biosciences",
+      "year": "2026",
+      "abstract": "",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "RNU2-2"
     },
     {
       "pmid": "42106822",
@@ -18704,6 +18866,36 @@
       "subcollection": "Vieillissement oculaire"
     },
     {
+      "pmid": "43184016",
+      "doi": "10.1097/icb.0000000000002037",
+      "zotero_key": "AERMSG2I",
+      "title": "Retinitis Pigmentosa Phenotype in the Setting of a Homozygous BEST1 Variant: A Case Report",
+      "authors": [
+        [
+          "Pragat J.",
+          "Muthu"
+        ],
+        [
+          "Spencer C.",
+          "Barrett"
+        ],
+        [
+          "Nicolas A.",
+          "Yannuzzi"
+        ]
+      ],
+      "journal": "Retinal Cases & Brief Reports",
+      "year": "2026",
+      "abstract": "PURPOSE: To report an atypical retinitis pigmentosa phenotype in a patient with a homozygous BEST1 c.682G>A (p.Asp228Asn) variant and a concurrent heterozygous RP1L1 variant of uncertain significance. METHODS: Clinical evaluation with multimodal retinal imaging, full-field electroretinography, visual field testing, and inherited retinal disease genetic panel testing. RESULTS: A 38-year-old male with a history of high myopia presented with progressive nyctalopia, peripheral vision loss, and photophobia. Clinical imaging and full-field electroretinography (ERG) disclosed advanced rod-cone degeneration. Genetic testing revealed homozygous BEST1 c.682G>A (p.Asp228Asn) and a concurrent heterozygous RP1L1 c.5632G>T (p.Glu1878Ter) variant of uncertain significance. The absence of classic vitelliform macular lesions, coupled with diffuse retinal pigmentary degeneration and extinguished electroretinogram responses, supports a phenotype more consistent with retinitis pigmentosa (RP) rather than a typical bestrophinopathy presentation. CONCLUSION: This case further expands the recognized phenotypic spectrum of BEST1-associated disease by describing an RP phenotype in a patient with homozygous BEST1 c.682G>A (p.Asp228Asn), while emphasizing the importance of multimodal imaging, genetic testing, and cautious genotype-phenotype interpretation when additional variants, such as RP1L1, are identified.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:search"
+      ],
+      "category": "6 - Genes",
+      "subcollection": "BEST1"
+    },
+    {
       "pmid": "41996228",
       "doi": "10.31348/2026/14",
       "zotero_key": "E79H4WSG",
@@ -20882,6 +21074,56 @@
       ],
       "category": "6 - Genes",
       "subcollection": "PDE6B"
+    },
+    {
+      "pmid": "43184038",
+      "doi": "10.1097/iae.0000000000005085",
+      "zotero_key": "Z5C5VDI8",
+      "title": "Successful Macular Hole Repair is Associated with Neighborhood Socioeconomic Status",
+      "authors": [
+        [
+          "Colin P.",
+          "Froines"
+        ],
+        [
+          "Paige J.",
+          "Arthur"
+        ],
+        [
+          "Alyssa C.",
+          "Huelsbeck"
+        ],
+        [
+          "Kyle D.",
+          "Peterson"
+        ],
+        [
+          "Michael M.",
+          "Altaweel"
+        ],
+        [
+          "Justin L.",
+          "Gottlieb"
+        ],
+        [
+          "T. Michael",
+          "Nork"
+        ],
+        [
+          "Jonathan S.",
+          "Chang"
+        ]
+      ],
+      "journal": "Retina",
+      "year": "2026",
+      "abstract": "PURPOSE: To evaluate neighborhood socioeconomic disadvantage, measured by the Area Deprivation Index (ADI), and its association with anatomic and visual outcomes following macular hole repair. METHODS: A retrospective single-center cohort study of adults undergoing vitrectomy for primary macular hole from 2017-2020. Exclusion criteria included traumatic macular hole, prior vitrectomy and missing OCT imaging. Clinical characteristics, OCT findings, surgical technique, and 9-digit ZIP codes were collected. Neighborhood-level socioeconomic status was determined using the ADI (0-100 scale; higher indicates greater disadvantage). The main outcome measure was single-operation anatomic success by ADI. Secondary outcomes included visual acuity and factors associated with surgical success. RESULTS: Among 184 eyes, single-operation anatomic success in 92.4%. After adjustment for measured clinical and demographic factors higher ADI was associated with increased odds of surgical failure (OR 1.10, 95% CI: 1.03, 1.19); each 20-point ADI increase associated with 10% higher odds of failure. Patients in the highest quartile ADI (most disadvantaged) had a lower rate of 20/40 or better visual acuity (34.8% vs 65.2%, p=0.006), higher rates of 20/200 or worse vision (19.6% vs 4.3%, p=0.05), and shorter follow-up (735 vs 1200 days, p=0.02) compared with the lowest quartile. Additional predictors associated with failure included 50 μm larger minimum linear diameter (OR 1.04), pathologic myopia or staphyloma (OR 3.06), and male sex (OR 2.83). CONCLUSIONS: Greater neighborhood socioeconomic disadvantage was associated with lower likelihood of single-operation success and worse functional outcomes after macular hole repair. Differences in access-related factors, including time to surgery and follow-up duration warrant further investigation.",
+      "cited_by_count": 0,
+      "centrality": 0,
+      "source_tags": [
+        "source:recent"
+      ],
+      "category": "5 - Pathologies",
+      "subcollection": "Retinal dystrophies"
     },
     {
       "pmid": "39217300",
