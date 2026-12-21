@@ -1,6 +1,716 @@
 {
- "generated_at": "2026-12-19T12:16:47Z",
+ "generated_at": "2026-12-21T16:05:00Z",
  "additions": [
+  {
+   "pmid": "43216924",
+   "doi": "10.1038/s41420-026-03521-0",
+   "title": "Nuclear roles of ciliopathy proteins BBS4 and BBS6 in the cellular stress response",
+   "year": "2026",
+   "subcollection": "BBS2",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T14:26:49Z"
+  },
+  {
+   "pmid": "24791142",
+   "doi": "",
+   "title": "Multimodal analysis of the progression of Best vitelliform macular dystrophy.",
+   "year": "2014",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "11449320",
+   "doi": "10.1076/opge.22.2.107.2226",
+   "title": "Best’s vitelliform macular dystrophy caused by a new mutation (Val89Ala) in the VMD2 gene",
+   "year": "2001",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "18775865",
+   "doi": "10.1167/iovs.08-2093",
+   "title": "Retinal Function in Best Macular Dystrophy: Relationship between Electrophysiological, Psychophysical, and Structural Measures of Damage",
+   "year": "2008",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "9439653",
+   "doi": "10.1007/s004390050627",
+   "title": "Refined genetic localization of the Best disease gene in 11q13 and physical mapping of linked markers on radiation hybrids",
+   "year": "1997",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "25068640",
+   "doi": "10.1016/j.ajo.2014.07.026",
+   "title": "Fundus Autofluorescence Patterns in Best Vitelliform Macular Dystrophy",
+   "year": "2014",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "26490373",
+   "doi": "10.1007/s00417-015-3194-9",
+   "title": "Functional assessment of the fundus autofluorescence pattern in Best vitelliform macular dystrophy",
+   "year": "2015",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "11934455",
+   "doi": "10.1016/s0042-6989(02)00034-2",
+   "title": "Mapping of retinal function in Best macular dystrophy using multifocal electroretinography",
+   "year": "2002",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "20375334",
+   "doi": "10.1167/iovs.10-5152",
+   "title": "Evaluation of Macular Structure and Function by OCT and Electrophysiology in Patients with Vitelliform Macular Dystrophy Due to Mutations in BEST1",
+   "year": "2010",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "29065010",
+   "doi": "10.1097/iae.0000000000001893",
+   "title": "INTRARETINAL HYPERREFLECTIVE FOCI IN BEST VITELLIFORM MACULAR DYSTROPHY",
+   "year": "2017",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "16009836",
+   "doi": "10.1001/archopht.123.7.944",
+   "title": "Quantitative Phenotyping of Chromatic Dysfunction in Best Macular Dystrophy",
+   "year": "2005",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "28376040",
+   "doi": "10.1097/iae.0000000000001634",
+   "title": "SPECTRAL DOMAIN OPTICAL COHERENCE TOMOGRAPHY FEATURES IN DIFFERENT STAGES OF BEST VITELLIFORM MACULAR DYSTROPHY",
+   "year": "2017",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "28233888",
+   "doi": "10.5301/ejo.5000878",
+   "title": "Optical Coherence Tomography in Best Vitelliform Macular Dystrophy",
+   "year": "2017",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "41955096",
+   "doi": "10.1016/j.celrep.2026.117229",
+   "title": "BEST1-mediated tonic excitation facilitates anxiety-like behaviors in a mouse model of chronic neuropathic pain",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "31455904",
+   "doi": "10.1038/s41433-019-0553-5",
+   "title": "A new paradigm for delivering personalised care: integrating genetics with surgical interventions in BEST1 mutations",
+   "year": "2019",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "40119514",
+   "doi": "10.1016/j.ymthe.2025.03.022",
+   "title": "Astrocytic BEST1 can serve as a target for functional recovery after ischemic stroke",
+   "year": "2025",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "21242858",
+   "doi": "10.1097/iae.0b013e3181f441c1",
+   "title": "PREFERENTIAL HYPERACUITY PERIMETER IN BEST VITELLIFORM MACULAR DYSTROPHY",
+   "year": "2011",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "12324875",
+   "doi": "10.1076/opge.23.3.167.7880",
+   "title": "Use of denaturing HPLC and automated sequencing to screen the VMD2 gene for mutations associated with Best's vitelliform macular dystrophy",
+   "year": "2002",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "26019622",
+   "doi": "10.1080/13102818.2014.988078",
+   "title": "Transepithelial resistance in human bestrophin-1 stably transfected Madin–Darby canine kidney cells",
+   "year": "2014",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "15126177",
+   "doi": "10.1016/j.ajo.2003.11.014",
+   "title": "Best's vitelliform macular dystrophy with pseudohypopyon: an optical coherence tomography study",
+   "year": "2004",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "43210213",
+   "doi": "10.1167/iovs.67.14.5",
+   "title": "Longitudinal Quantitative Analysis of En Face Optical Coherence Tomography Topographical Patterns as a Candidate Biomarker in BEST1-Related Maculopathy",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "40556259",
+   "doi": "10.1080/13816810.2025.2521657",
+   "title": "Unilateral maculopathy associated with autosomal dominant bestrophinopathy",
+   "year": "2025",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "41843411",
+   "doi": "10.1002/epi.70176",
+   "title": "Non‐synaptic GABA release as a trigger for synchronous epileptiform network patterns",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "22742532",
+   "doi": "10.1089/jop.2011.0250",
+   "title": "Functional and Anatomic Changes in Bilateral Choroidal Neovascularization Associated with Vitelliform Macular Dystrophy After Intravitreal Bevacizumab",
+   "year": "2012",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "22584882",
+   "doi": "10.1159/000338750",
+   "title": "Unilateral Vitelliform Phenotype in Autosomal Recessive Bestrophinopathy",
+   "year": "2012",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "29781975",
+   "doi": "10.1097/iae.0000000000002183",
+   "title": "NOVEL BEST1 MUTATIONS DETECTED BY NEXT-GENERATION SEQUENCING IN A CHINESE POPULATION WITH VITELLIFORM MACULAR DYSTROPHY",
+   "year": "2018",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "43040518",
+   "doi": "10.1186/s13041-026-01340-z",
+   "title": "Best1 shapes the depth and stability of NREM sleep",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "11698745",
+   "doi": "10.1097/00004397-200110000-00015",
+   "title": "Best’s Macular Dystrophy",
+   "year": "2001",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "15734003",
+   "doi": "10.1016/j.ajo.2004.07.039",
+   "title": "Optical coherence tomography in Best's disease: An observational case report",
+   "year": "2005",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "30593719",
+   "doi": "10.1111/aos.13994",
+   "title": "Novel BEST 1 mutations and special clinical characteristics of autosomal recessive bestrophinopathy in Chinese patients",
+   "year": "2018",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "9152128",
+   "doi": "10.1001/archopht.1997.01100150611006",
+   "title": "In Vivo Fundus Autofluorescence in Macular Dystrophies",
+   "year": "1997",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "29664989",
+   "doi": "10.3928/23258160-20180329-14",
+   "title": "Choroidal Caverns: A Previously Unreported Optical Coherence Tomography Finding in Best Vitelliform Dystrophy",
+   "year": "2018",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:28:54Z"
+  },
+  {
+   "pmid": "43198966",
+   "doi": "10.1136/bjo-2026-330593",
+   "title": "Macular oedema in proliferative vitreoretinopathy-related retinal detachment: associated factors, prognosis and treatment",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T14:28:58Z"
+  },
+  {
+   "pmid": "43206082",
+   "doi": "10.1136/bcr-2026-276061",
+   "title": "Asymptomatic 360-degree peripheral retinal hyperpigmentation as a presentation of autosomal dominant vitreoretinochoroidopathy",
+   "year": "2026",
+   "subcollection": "BEST1",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T14:28:58Z"
+  },
+  {
+   "pmid": "24051377",
+   "doi": "10.1172/jci69448",
+   "title": "Disruption of CEP290 microtubule/membrane-binding domains causes retinal degeneration",
+   "year": "2013",
+   "subcollection": "CEP290",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:43:14Z"
+  },
+  {
+   "pmid": "28902924",
+   "doi": "10.1590/1414-431x20176177",
+   "title": "Molecular analysis of CIB4 gene and protein in Kermani sheep",
+   "year": "2017",
+   "subcollection": "CIB2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:47:59Z"
+  },
+  {
+   "pmid": "43201388",
+   "doi": "10.3389/fmed.2026.1976838",
+   "title": "SPP1 derived from M2 macrophage-infiltrated immune microenvironment: a novel diagnostic biomarker for Fuchs’ endothelial corneal dystrophy",
+   "year": "2026",
+   "subcollection": "COL8A2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:56:56Z"
+  },
+  {
+   "pmid": "43216799",
+   "doi": "10.1016/j.jtos.2026.12.006",
+   "title": "Corneal edema across pathologies: shared mechanisms, multimodal imaging, and disease-specific management",
+   "year": "2026",
+   "subcollection": "COL8A2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T14:56:56Z"
+  },
+  {
+   "pmid": "43198965",
+   "doi": "10.1136/bjo-2026-331107",
+   "title": "Association of CTG18.1 repeat length with corneal structural severity, densitometric progression and keratoplasty risk in Fuchs endothelial corneal dystrophy",
+   "year": "2026",
+   "subcollection": "COL8A2",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T14:56:59Z"
+  },
+  {
+   "pmid": "25963972",
+   "doi": "10.1007/s00439-015-1559-0",
+   "title": "Genetics of skin color variation in Europeans: genome-wide association studies with functional follow-up",
+   "year": "2015",
+   "subcollection": "OCA2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:26:01Z"
+  },
+  {
+   "pmid": "43210236",
+   "doi": "10.1167/iovs.67.14.16",
+   "title": "Photoreprogramming Cone Phenotypic Plasticity: Retinoic Acid Signaling Mediates Red Light Regulation of Ocular Refractive Development",
+   "year": "2026",
+   "subcollection": "OPN1MW",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:27:41Z"
+  },
+  {
+   "pmid": "43213998",
+   "doi": "10.1002/ccr3.74144",
+   "title": "Focal Dermal Hypoplasia in a Male Child With a Mosaic PORCN Variant: Oral Manifestations and Multidisciplinary Management",
+   "year": "2026",
+   "subcollection": "PORCN",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:31:58Z"
+  },
+  {
+   "pmid": "43210243",
+   "doi": "10.1167/iovs.67.14.10",
+   "title": "Photoreceptor Degeneration Induced by Rhodopsin Overexpression Can Be Driven by a Mechanism Other Than Outer Segment Structural Defects",
+   "year": "2026",
+   "subcollection": "RHO",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:36:39Z"
+  },
+  {
+   "pmid": "43216958",
+   "doi": "10.1111/ocr.70218",
+   "title": "Effects of Lingual Root Torque on Maxillary Incisors Root Movement During Anterior Spacing Closure Using Clear Aligners",
+   "year": "2026",
+   "subcollection": "RNU2-2",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:37:48Z"
+  },
+  {
+   "pmid": "43210165",
+   "doi": "10.1167/iovs.67.14.22",
+   "title": "Multicenter Study of Retinal Dystrophies Caused by Variants in RNU4ATAC.",
+   "year": "2026",
+   "subcollection": "RNU4ATAC",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:38:05Z"
+  },
+  {
+   "pmid": "43205627",
+   "doi": "10.1016/j.exer.2026.111370",
+   "title": "MCL-1 gene augmentation preserves photoreceptors and improves therapeutic outcomes in RPE65-based LCA2 gene therapy",
+   "year": "2026",
+   "subcollection": "RPE65",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:39:27Z"
+  },
+  {
+   "pmid": "43210613",
+   "doi": "10.1097/md.0000000000051912",
+   "title": "Natural course and surgical management observation of late-onset congenital macular schisis: A case report",
+   "year": "2026",
+   "subcollection": "RS1",
+   "category": "6 - Genes",
+   "source": "source:recent",
+   "uploaded_at": "2026-12-21T15:41:12Z"
+  },
+  {
+   "pmid": "43203074",
+   "doi": "10.7554/elife.110525.3",
+   "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development",
+   "year": "2026",
+   "subcollection": "SOX2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:48:11Z"
+  },
+  {
+   "pmid": "24389873",
+   "doi": "10.1095/biolreprod.113.111526",
+   "title": "Functional Characterization of SOX2 in Bovine Preimplantation Embryos1",
+   "year": "2014",
+   "subcollection": "SOX2",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:48:11Z"
+  },
+  {
+   "pmid": "43198828",
+   "doi": "10.1016/j.vph.2026.107746",
+   "title": "Angiopoietin-Tie2 signaling in endothelial barrier dysfunction: context-dependent state transitions across vascular beds and therapeutic translation",
+   "year": "2026",
+   "subcollection": "TEK",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:53:34Z"
+  },
+  {
+   "pmid": "15744520",
+   "doi": "10.1007/s00439-005-1269-0",
+   "title": "Rapid genotyping for most common TGFBI mutations with real-time polymerase chain reaction",
+   "year": "2005",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "12942051",
+   "doi": "",
+   "title": "Transforming growth factor beta induced protein accumulation in granular corneal dystrophy type III (Reis-Bücklers dystrophy). Identification by mass spectrometry in 15 year old two-dimensional protein gels.",
+   "year": "2003",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "21311742",
+   "doi": "",
+   "title": "Molecular genetics of Chinese families with TGFBI corneal dystrophies.",
+   "year": "2011",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "18636123",
+   "doi": "",
+   "title": "An atypical phenotype of Reis-Bücklers corneal dystrophy caused by the G623D mutation in TGFBI.",
+   "year": "2008",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "26949635",
+   "doi": "10.18240/ijo.2016.02.03",
+   "title": "Uncovering the profile of mutations of transforming growth factor beta-induced gene in Chinese corneal dystrophy patients",
+   "year": "2016",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "11685063",
+   "doi": "10.1097/00003226-200111000-00013",
+   "title": "BIGH3 Gene Mutations and Rapid Detection in Korean Patients With Corneal Dystrophy",
+   "year": "2001",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "12392546",
+   "doi": "10.1046/j.1432-1033.2002.03205.x",
+   "title": "BIGH3 (TGFBI) Arg124 mutations influence the amyloid conversion of related peptides in vitro: Implications in the BIGH3‐linked corneal dystrophies",
+   "year": "2002",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "19461933",
+   "doi": "",
+   "title": "Double mutation (R124H, N544S) of TGFBI in two sisters with combined expression of Avellino and lattice corneal dystrophies.",
+   "year": "2009",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "24413275",
+   "doi": "10.1097/opx.0000000000000159",
+   "title": "Granular Corneal Dystrophy: A Novel Approach to Classification and Treatment",
+   "year": "2014",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "16606891",
+   "doi": "10.1001/archopht.124.4.589",
+   "title": "Two Cases of Reis-Bücklers Corneal Dystrophy (Granular Corneal Dystrophy Type III) Caused by Spontaneous Mutations in the TGFBI Gene",
+   "year": "2006",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "17980739",
+   "doi": "10.1016/j.ophtha.2007.07.029",
+   "title": "Spontaneous and Inheritable R555Q Mutation in the TGFBI/BIGH3 Gene in Two Unrelated Families Exhibiting Bowman’s Layer Corneal Dystrophy",
+   "year": "2007",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "16900028",
+   "doi": "10.1097/01.icu.0000233955.94347.84",
+   "title": "Genetics of corneal dystrophies: the evolving landscape",
+   "year": "2006",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "22644324",
+   "doi": "10.1007/s00223-012-9613-6",
+   "title": "Targeted Disruption of TGFBI in Mice Reveals Its Role in Regulating Bone Mass and Bone Size through Periosteal Bone Formation",
+   "year": "2012",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "20011632",
+   "doi": "",
+   "title": "Denaturation and solvent effect on the conformation and fibril formation of TGFBIp.",
+   "year": "2009",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "22355247",
+   "doi": "",
+   "title": "Phenotype-genotype correlations in patients with TGFBI-linked corneal dystrophies in Taiwan.",
+   "year": "2012",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "17653042",
+   "doi": "",
+   "title": "Evidence against a blood derived origin for transforming growth factor beta induced protein in corneal disorders caused by mutations in the TGFBI gene.",
+   "year": "2007",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "28358433",
+   "doi": "10.3892/mmr.2017.6414",
+   "title": "TGFBI gene mutations analysis in Chinese families with corneal dystrophies",
+   "year": "2017",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "18385782",
+   "doi": "",
+   "title": "Atypical asymmetric lattice corneal dystrophy associated with a novel homozygous mutation (Val624Met) in the TGFBI gene.",
+   "year": "2008",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "27737463",
+   "doi": "10.1167/iovs.16-19818",
+   "title": "Genotype-Phenotype Correlation for TGFBI Corneal Dystrophies Identifies p.(G623D) as a Novel Cause of Epithelial Basement Membrane Dystrophy",
+   "year": "2016",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "21921985",
+   "doi": "",
+   "title": "Genotype-phenotype correlation of TGFBI corneal dystrophies in Polish patients.",
+   "year": "2011",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
+  {
+   "pmid": "42792893",
+   "doi": "10.3390/genes17090999",
+   "title": "A Novel Loss-of-Function Variant in TGFBI Associated with Non-Syndromic Orofacial Clefts in a Chinese Pedigree",
+   "year": "2026",
+   "subcollection": "TGFBI",
+   "category": "6 - Genes",
+   "source": "source:citation",
+   "uploaded_at": "2026-12-21T15:55:38Z"
+  },
   {
    "pmid": "43178510",
    "doi": "10.7759/cureus.120991",
@@ -13220,226 +13930,6 @@
    "category": "6 - Genes",
    "source": "source:search",
    "uploaded_at": "2026-10-27T13:18:26Z"
-  },
-  {
-   "pmid": "42910810",
-   "doi": "10.1167/iovs.67.12.50",
-   "title": "Quantitative Fundus Autofluorescence in Geographic Atrophy Secondary to AMD: Comparison With Stargardt Disease, PRPH2-Associated Retinal Dystrophies, and Healthy Controls",
-   "year": "2026",
-   "subcollection": "ABCA4",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T12:16:54Z"
-  },
-  {
-   "pmid": "42913097",
-   "doi": "10.1093/g3journal/jkag292",
-   "title": "Transcriptomics of independent CRISPR-edited cell lines reveal ciliary-specific ARL13B dependent changes",
-   "year": "2026",
-   "subcollection": "ARL3",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T12:21:02Z"
-  },
-  {
-   "pmid": "42919179",
-   "doi": "10.1186/s12886-026-05161-5",
-   "title": "Variants and genotype-phenotype correlation of CRYBB2 gene in eight Chinese families with congenital cataract and other congenital ocular anomalies",
-   "year": "2026",
-   "subcollection": "CRYBB2",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T12:31:07Z"
-  },
-  {
-   "pmid": "42256003",
-   "doi": "10.1016/j.xops.2026.101205",
-   "title": "Hemispheric Asymmetry of Outer Retinal Structure and Function in Retinitis Pigmentosa",
-   "year": "2026",
-   "subcollection": "EYS",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T12:34:42Z"
-  },
-  {
-   "pmid": "42912778",
-   "doi": "10.1371/journal.pone.0361193",
-   "title": "Lens dislocation, OCTA, and archived FBN1 reports: An exploratory study",
-   "year": "2026",
-   "subcollection": "FBN1",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T12:36:33Z"
-  },
-  {
-   "pmid": "42925239",
-   "doi": "10.1080/03008207.2026.2751064",
-   "title": "Age-dependent role of BMP13 in cartilage homeostasis",
-   "year": "2026",
-   "subcollection": "GDF6",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T12:41:19Z"
-  },
-  {
-   "pmid": "42906679",
-   "doi": "10.1016/j.jbc.2026.113632",
-   "title": "Mapping of pikachurin heparan sulfate modification to a region dispensable for synaptic localization in photoreceptors",
-   "year": "2026",
-   "subcollection": "GPR179",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T12:46:53Z"
-  },
-  {
-   "pmid": "24573816",
-   "doi": "10.1002/rcm.6846",
-   "title": "Accessibilities of N ‐terminal myristoyl chain and cysteines in guanylyl cyclase‐activating protein‐2 (GCAP‐2) studied by covalent labeling and mass spectrometry",
-   "year": "2014",
-   "subcollection": "GUCA1A",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T12:51:30Z"
-  },
-  {
-   "pmid": "24723847",
-   "doi": "10.3389/fnmol.2014.00021",
-   "title": "ROS-GC interlocked Ca2+-sensor S100B protein signaling in cone photoreceptors: review",
-   "year": "2014",
-   "subcollection": "GUCY2D",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T12:53:16Z"
-  },
-  {
-   "pmid": "31119733",
-   "doi": "10.1111/bjh.15981",
-   "title": "A nonsense variant in the Hexokinase 1 gene ( HK 1) causing severe non‐spherocytic haemolytic anaemia: genetic analysis exemplifies ambiguity due to multiple Isoforms",
-   "year": "2019",
-   "subcollection": "HK1",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T12:55:22Z"
-  },
-  {
-   "pmid": "42924990",
-   "doi": "10.1167/iovs.67.12.59",
-   "title": "Genetic and Clinical Characterization of Early-Onset High Myopia With or Without Cataract Due to Biallelic P3H2 Variants",
-   "year": "2026",
-   "subcollection": "LOXL3",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T13:00:38Z"
-  },
-  {
-   "pmid": "42914060",
-   "doi": "10.1016/j.bbamcr.2026.120239",
-   "title": "Dysregulated PIKfyve-dependent inhibition of ClC-7 causes ammonium-dependent endolysosomal vacuolization and autophagic flux impairment: Rescue by glutaminase inhibition",
-   "year": "2026",
-   "subcollection": "PIKFYVE",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:13:09Z"
-  },
-  {
-   "pmid": "40170356",
-   "doi": "10.1016/j.xhgg.2025.100429",
-   "title": "Severe Joubert syndrome in family with homozygous POC1B p.Arg106Pro variant is due to a co-inherited deep-intronic mutation in the neighboring CEP290 gene",
-   "year": "2025",
-   "subcollection": "POC1B",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:17:22Z"
-  },
-  {
-   "pmid": "17026467",
-   "doi": "10.1111/j.1399-0039.2006.00679.x",
-   "title": "Isolation, molecular cloning and in vitro expression of rhesus monkey (Macaca mulatta) prominin‐1.s1 complementary DNA encoding a potential hematopoietic stem cell antigen",
-   "year": "2006",
-   "subcollection": "PROM1",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:19:36Z"
-  },
-  {
-   "pmid": "42885366",
-   "doi": "10.64898/2026.10.07.26364649",
-   "title": "Advancing genetic pathogenicity prediction with three-dimensional proteoform-phenotype analysis",
-   "year": "2026",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "25447119",
-   "doi": "10.1016/j.ajo.2014.10.033",
-   "title": "High Prevalence of PRPH2 in Autosomal Dominant Retinitis Pigmentosa in France and Characterization of Biochemical and Clinical Features",
-   "year": "2014",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "32660024",
-   "doi": "10.3390/genes11070773",
-   "title": "PRPH2-Related Retinal Diseases: Broadening the Clinical Spectrum and Describing a New Mutation",
-   "year": "2020",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "37466729",
-   "doi": "10.1007/s00018-023-04851-3",
-   "title": "Comparative study of PRPH2 D2 loop mutants reveals divergent disease mechanism in rods and cones",
-   "year": "2023",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "25675413",
-   "doi": "10.1001/jamaophthalmol.2014.6115",
-   "title": "Founder Effect of a c.828+3A>T Splice Site Mutation in Peripherin 2 (PRPH2) Causing Autosomal Dominant Retinal Dystrophies",
-   "year": "2015",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "31618092",
-   "doi": "10.1080/13816810.2019.1678178",
-   "title": "PRPH2 mutation as the cause of various clinical manifestations in a family affected with inherited retinal dystrophy",
-   "year": "2019",
-   "subcollection": "PRPH2",
-   "category": "6 - Genes",
-   "source": "source:citation",
-   "uploaded_at": "2026-10-26T13:20:48Z"
-  },
-  {
-   "pmid": "42885952",
-   "doi": "10.1080/08820538.2026.2746532",
-   "title": "Clinical Spectrum and Insights from One Year of Ocular Genetics at a Single Tertiary Eye Care Centre",
-   "year": "2026",
-   "subcollection": "SLC45A2",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T13:33:03Z"
-  },
-  {
-   "pmid": "42923505",
-   "doi": "10.1159/msy/adrag009",
-   "title": "Usher Syndrome Type 2A and Epileptic Encephalopathy with Spike-Wave Activation in Sleep: A Coincidental Dual Diagnosis? Case Report",
-   "year": "2026",
-   "subcollection": "USH2A",
-   "category": "6 - Genes",
-   "source": "source:recent",
-   "uploaded_at": "2026-10-26T13:39:13Z"
   }
  ]
 }
